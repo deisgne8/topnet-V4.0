@@ -16380,3 +16380,31 @@ body:is(.connectivity-category-page-body, .internet-connectivity-page-body) .sit
   .managed-security-page-body .internet-breadcrumb { right:24px!important; bottom:18px!important; left:24px!important; }
   .managed-security-page-body .internet-connectivity-hero-copy { transform:none; }
 }
+
+/* Connectivity branches shared by the navigation and service catalog. */
+.connectivity-menu-group {min-width:0}
+.connectivity-menu-group strong,.connectivity-subheading {
+  display:block;color:#c6e9b4;font-size:15px;line-height:1.4;font-weight:600;
+}
+.connectivity-subheading {grid-column:1/-1;flex-basis:100%;margin-top:10px}
+#connectivity-solutions {margin-top:clamp(60px,7vw,108px)}
+.connectivity-section-heading[id] {scroll-margin-top:110px}
+@media(min-width:801px){
+  .connectivity-section-heading[id] + .connectivity-capability-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:800px){
+  .connectivity-menu-group + .connectivity-menu-group {margin-top:16px}
+  .connectivity-section-heading[id] + .connectivity-capability-grid {grid-template-columns:1fr!important}
+}
+body.services-page-body article#connectivity-services {
+  height:auto!important;max-height:none!important;min-height:0!important;
+}
+body.services-page-body article#connectivity-services .services-card-body {
+  position:relative!important;inset:auto!important;transform:none!important;
+  height:auto!important;max-height:none!important;padding-block:40px!important;
+}
+@media(max-width:800px){
+  body.services-page-body article#connectivity-services {width:100%!important;margin:0!important}
+  body.services-page-body article#connectivity-services .services-card-link {display:inline-flex!important}
+  body.services-page-body article#connectivity-services .services-card-body {padding:24px 16px!important}
+}

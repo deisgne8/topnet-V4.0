@@ -47,7 +47,7 @@ if (siteCursor && window.matchMedia('(hover:hover) and (pointer:fine)').matches 
 }
 
 const serviceContent = {
-  connectivity: ['Connectivity Services', 'Internet Connectivity', 'Data Connectivity', 'SD-WAN Connectivity', 'VPN Connectivity'],
+  connectivity: ['Connectivity', 'Internet Connectivity', 'Data Connectivity', 'SD-WAN Connectivity', 'VPN Solutions'],
   clouding: ['Clouding Services', 'Rayadah Cloud', 'Public Clouds', 'Storage Services'],
   hosting: ['Hosting Services', 'Hosting Services', 'Saudi Domain Registration'],
   colocation: ['Co-Location Services', 'Secured Cage', 'Dedicated Rack', 'Shared Rack', 'Cross Connect', 'Bare Metal Servers'],
@@ -95,7 +95,7 @@ const serviceRoutes = {
   'Consulting Services': 'security-consulting.html',
   'Security Consulting': 'security-consulting.html',
   'SD-WAN Connectivity': 'sd-wan-connectivity.html',
-  'VPN Connectivity': 'vpn-connectivity.html',
+  'VPN Solutions': 'vpn-connectivity.html',
   'Collaboration': 'collaboration.html',
   'Low Current': 'low-current.html',
   'IT Consulting': 'it-consulting.html',
@@ -189,6 +189,18 @@ document.querySelectorAll('.service-category').forEach((category) => {
         const href = serviceRoutes[capability] || '#';
         return `<a href="${encodeURI(href)}">${capability} <span aria-hidden="true">→</span></a>`;
       }).join('');
+      if (category.dataset.service === 'connectivity') {
+        const links = [...capabilities.children];
+        const groups = ['Connectivity Services', 'Connectivity Solutions'].map((label, index) => {
+          const group = document.createElement('div');
+          group.className = 'connectivity-menu-group';
+          const heading = document.createElement('strong');
+          heading.textContent = label;
+          group.append(heading, ...links.slice(index * 2, index * 2 + 2));
+          return group;
+        });
+        capabilities.replaceChildren(...groups);
+      }
     }
   };
   category.addEventListener('mouseenter', activateCategory);
