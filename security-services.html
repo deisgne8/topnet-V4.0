@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="styles.css?rev=20261024-services-hero-spacing-1" />
     <link rel="stylesheet" href="responsive.css?rev=20261024-menu-visible-1" />
       <link rel="stylesheet" href="footer-theme.css?rev=20261127-footer-theme-1" />
-    <link rel="stylesheet" href="security-explorer.css">
+    <link rel="stylesheet" href="security-explorer.css?v=2">
 </head>
   <body class="connectivity-category-page-body services-page-body security-category-page-body">
     <div class="site-cursor" aria-hidden="true"><span></span><i></i></div>
@@ -99,23 +99,21 @@
         </div>
       </section>
 
-      <section id="capabilities" class="security-explorer section-shell" aria-label="Security solutions by category">
-        <div class="security-index">
-          <label for="security-choice">Security categories</label>
-          <select id="security-choice"></select>
-          <nav aria-label="Security categories" id="security-nav"></nav>
-          <a class="mini-cta" href="#enquiry">Discuss your requirements <span aria-hidden="true"></span></a>
+      <section id="capabilities" class="security-explorer" aria-labelledby="security-title">
+        <div class="security-kicker">Security Solutions</div>
+        <div class="security-heading">
+          <h2 id="security-title">Explore solutions by<br> security category.</h2>
+          <p>Protect your business, data and infrastructure against evolving threats.</p>
         </div>
-        <div id="security-view">
+        <div role="tablist" aria-label="Security categories" id="security-nav"></div>
+        <div id="security-view" role="tabpanel">
           <div class="security-intro">
-            <div>
-              <h2 id="security-name" aria-live="polite"></h2>
-              <p id="security-description"></p>
-            </div>
-            <img id="security-art" alt="" width="160" height="160">
+            <a id="security-link"></a>
+            <h3 id="security-name"></h3>
+            <p id="security-description"></p>
+            <a class="security-cta" href="#enquiry">Discuss your requirements <span aria-hidden="true">→</span></a>
           </div>
           <div id="security-list"></div>
-          <a id="security-link" class="button button-secondary"></a>
         </div>
       </section>
 
@@ -182,6 +180,6 @@
     <div class="footer-backdrop" aria-hidden="true"></div>
 
     <script src="service-pages.js?rev=20261128-complete-dropdown"></script>
-    <script src="security-explorer.js"></script>
+    <script src="security-explorer.js?v=2"></script>
   </body>
 </html>
