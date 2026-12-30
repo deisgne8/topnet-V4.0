@@ -1,0 +1,9 @@
+.DS_Store
+__MACOSX/
+git.env
+
+# Local review material and source archive
+docs/
+design-qa.md
+qa-*-results.json
+rayadah-cloud-service-images.zip

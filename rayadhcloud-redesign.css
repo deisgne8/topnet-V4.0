@@ -1,0 +1,2014 @@
+/* Layout system for the standalone Rayadhcloud redesign. */
+.rayadh-redesign { --rc-blue:#55d3ff; --rc-line:rgba(124,204,255,.22); }
+.rayadh-redesign .rayadah-hero { min-height: 760px; overflow:hidden; }
+.rayadh-redesign .rayadah-about-intro { max-width: 1440px; min-height:610px; display:grid!important; grid-template-columns: 1fr 1fr; align-items:center; gap:3rem; padding:70px 40px 100px!important; }
+.rayadh-redesign .rayadah-about-copy { max-width: 680px!important; text-align:left!important; margin:0!important; }
+.rayadh-redesign .rayadah-about-copy h1 {  }
+.rayadh-redesign .rayadah-about-copy .about-page-lead { margin:28px 0 0!important; max-width:560px; }
+.rayadh-redesign .rayadah-actions { justify-content:flex-start!important; }
+.platform-art { position:relative; height:480px; display:grid; place-items:center; isolation:isolate; }
+.platform-art:before { content:""; position:absolute; width:75%; aspect-ratio:1; border-radius:50%; background:radial-gradient(circle,rgba(35,153,232,.28),transparent 67%); filter:blur(18px); }
+.platform-orbit { position:absolute; width:min(84%,430px); aspect-ratio:1; border:1px solid rgba(105,205,255,.3); border-radius:50%; transform:rotateX(64deg) rotate(-20deg); }
+.platform-orbit:after { content:""; position:absolute; width:9px; height:9px; background:#55d3ff; border-radius:50%; top:12%; left:18%; box-shadow:0 0 22px #55d3ff; }
+.platform-orbit.orbit-two { width:min(64%,330px); transform:rotateX(64deg) rotate(48deg); border-style:dashed; animation:orbit-turn 32s linear infinite; }
+@keyframes orbit-turn { to { transform:rotateX(64deg) rotate(408deg); } }
+.platform-core { z-index:1; width:220px; height:220px; border:1px solid #55d3ff; border-radius:50%; background:radial-gradient(circle at 40% 30%,#151a2c,#151a2c 70%); box-shadow:0 0 65px rgba(38,166,236,.24),inset 0 0 45px rgba(81,201,251,.1); display:flex; flex-direction:column; justify-content:center; align-items:center; letter-spacing:.2em; color:#55d3ff; }
+.platform-core strong { font-size:36px; color:white; letter-spacing:.06em; }.platform-core small {  margin-top:12px; letter-spacing:.16em; }
+.platform-node { position:absolute;  color:#55d3ff; padding:10px 13px; border:1px solid var(--rc-line); background:#151a2c; border-radius:4px; }
+.node-compute{top:14%;left:17%}.node-security{top:23%;right:4%}.node-storage{bottom:21%;left:5%}.node-ops{bottom:12%;right:14%}
+.rayadh-redesign .rayadah-trust-strip { max-width:none!important; margin:0!important; padding:28px 4%!important; border-block:1px solid var(--rc-line); }
+.rayadh-redesign .rayadah-trust-item { border:0!important; border-right:1px solid var(--rc-line)!important; padding:10px 24px!important; }.rayadh-redesign .rayadah-trust-item:last-child{border:0!important}.rayadh-redesign .rayadah-trust-item img{width:32px!important;height:32px!important}.rayadh-redesign .rayadah-trust-copy small{display:none!important}
+.rayadh-redesign .rayadah-section { padding-top:130px!important; padding-bottom:130px!important; }
+.rayadh-redesign .rayadah-model { display:grid; grid-template-columns:.85fr 1.15fr; gap:8%; align-items:start; }
+.rayadh-redesign .rayadah-model .rayadah-section-intro { position:sticky; top:40px; }
+.rayadh-redesign .rayadah-model-grid { display:flex!important; flex-direction:column; gap:0!important; }
+.rayadh-redesign .rayadah-model-card { min-height:0!important; display:grid!important; grid-template-columns:110px 1fr; gap:25px; align-items:center; padding:24px 0!important; border:0!important; border-top:1px solid var(--rc-line)!important; border-radius:0!important; background:transparent!important; }
+.rayadh-redesign .rayadah-model-visual { width:110px!important; height:105px!important; margin:0!important; border-radius:8px; overflow:hidden; }.rayadh-redesign .rayadah-model-visual img { width:100%;height:100%;object-fit:cover; }.rayadh-redesign .rayadah-model-copy{padding:0!important}.rayadh-redesign .rayadah-model-copy h3{margin-bottom:8px!important}
+.capability-explorer { display:grid; grid-template-columns: .9fr 1.1fr; gap:5%; margin-top:64px; }.capability-tabs { display:flex; flex-direction:column; }.capability-tabs button { width:100%; text-align:left; display:flex; align-items:center; gap:24px; padding:22px 10px; border:0; border-bottom:1px solid var(--rc-line); background:none; color:inherit; font:inherit; cursor:pointer; }.capability-tabs button span { color:#5b89a6;  }.capability-tabs button b{margin-left:auto; font-weight:400; opacity:.4}.capability-tabs button[aria-selected=true]{color:#fff; border-color:#55d3ff}.capability-tabs button[aria-selected=true] span,.capability-tabs button[aria-selected=true] b{color:#55d3ff;opacity:1}.capability-tabs button:focus-visible{outline:2px solid #55d3ff;outline-offset:3px}
+.capability-detail { min-height:440px; padding:36px; display:flex; flex-direction:column; justify-content:space-between; border:1px solid rgba(108,202,255,.3); background:radial-gradient(circle at 80% 18%,rgba(55,161,221,.24),transparent 38%),#151a2c; border-radius:8px; }.capability-detail-top{display:flex;justify-content:space-between;color:#55d3ff;}.capability-detail-top img{width:74px;height:74px;padding:16px;border:1px solid var(--rc-line);border-radius:50%}.capability-kicker{color:#55d3ff}.capability-detail h3{margin:12px 0}.capability-detail p{max-width:500px;color:inherit;line-height:1.7}.capability-link{display:inline-block;margin-top:28px;color:#55d3ff;font-weight:700}.capability-link span{margin-left:12px}
+.rayadh-redesign .rayadah-calculator { border:1px solid var(--rc-line); border-radius:8px; overflow:hidden; }
+.rayadh-redesign .rayadah-journey-preview { display:none!important; }.rayadh-redesign .rayadah-journey-editorial { display:block!important; }.rayadh-redesign .rayadah-journey-editorial-heading { max-width:850px; }.rayadh-redesign .rayadah-journey-editorial-content { margin-top:45px!important; }.rayadh-redesign .rayadah-journey-list { display:grid!important; grid-template-columns:repeat(4,1fr); gap:0!important; border-top:1px solid var(--rc-line); }.rayadh-redesign .rayadah-journey-list li { padding:25px 20px 0 0!important; border:0!important; }.rayadh-redesign .rayadah-journey-list li button { width:100%; text-align:left; }.rayadh-redesign .rayadah-journey-list li p { display:block!important; opacity:1!important; }
+.rayadh-redesign .rayadah-contact .contact-wrap { border:1px solid var(--rc-line); background:rgba(16,41,64,.7); border-radius:8px; padding:clamp(30px,5vw,70px)!important; }
+@media(max-width:850px){.rayadh-redesign .rayadah-about-intro{grid-template-columns:1fr;gap:0;padding:55px 24px 60px!important}.rayadh-redesign .rayadah-hero{min-height:0}.platform-art{height:340px}.platform-core{width:160px;height:160px}.platform-core strong{font-size:27px}.rayadh-redesign .rayadah-model{grid-template-columns:1fr;gap:40px}.rayadh-redesign .rayadah-model .rayadah-section-intro{position:static}.capability-explorer{grid-template-columns:1fr;gap:25px}.capability-detail{min-height:340px}.rayadh-redesign .rayadah-section{padding-top:85px!important;padding-bottom:85px!important}.rayadh-redesign .rayadah-journey-list{grid-template-columns:repeat(2,1fr)}.rayadh-redesign .rayadah-trust-strip{grid-template-columns:repeat(2,1fr)!important}.rayadh-redesign .rayadah-trust-item{padding:15px!important}}
+@media(max-width:480px){.platform-art{height:290px}.platform-node{}.rayadh-redesign .rayadah-trust-strip{grid-template-columns:1fr!important}.rayadh-redesign .rayadah-trust-item{border-right:0!important;border-bottom:1px solid var(--rc-line)!important}.rayadh-redesign .rayadah-journey-list{grid-template-columns:1fr}.rayadh-redesign .rayadah-model-card{grid-template-columns:75px 1fr}.rayadh-redesign .rayadah-model-visual{width:75px!important;height:75px!important}}
+@media(prefers-reduced-motion:reduce){.platform-orbit.orbit-two{animation:none}}
+.rayadh-redesign .rayadah-about-copy h1,.rayadh-redesign .rayadah-about-copy h1 .about-title-line { text-align:left!important; }
+@media (min-width: 1100px) {
+  .rayadh-redesign .rayadah-about-intro { grid-template-columns: minmax(0, 1.45fr) minmax(300px, .75fr); gap: 1rem; }
+  .rayadh-redesign .rayadah-about-copy { max-width: none!important; }
+  .rayadh-redesign .rayadah-about-copy h1 .about-title-line { white-space: nowrap; }
+}
+.platform-art::before { display:none; }
+.platform-hero-image { display:block; width:100%; height:100%; object-fit:contain; }
+@media (min-width: 1100px) {
+  .rayadh-redesign .platform-hero-image { width: 140%; max-width: none; height: 120%; }
+}
+@media (min-width: 851px) {
+  .rayadh-redesign .rayadah-about-intro { padding-left: max(var(--page-gutter), 6vw)!important; padding-right: max(var(--page-gutter), 6vw)!important; }
+}
+@media (min-width: 851px) {
+  .rayadh-redesign .rayadah-about-intro { padding-left: 40px!important; }
+}
+/* Match the horizontal inset used by the page sections. */
+.rayadh-redesign .rayadah-about-intro {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+  justify-items: stretch;
+  padding-left: max(var(--page-gutter), 6vw)!important;
+  padding-right: max(var(--page-gutter), 6vw)!important;
+}
+.rayadh-redesign .rayadah-about-copy { justify-self: start; width: 100%; }
+@media (max-width: 767px) {
+  .rayadh-redesign .rayadah-about-intro { padding-left: 24px!important; padding-right: 24px!important; }
+}
+@media (min-width: 1100px) {
+  .rayadh-redesign .platform-hero-image { width: 120%; height: 110%; }
+}
+.rayadh-redesign .platform-hero-image { animation: rayadh-hero-float 6s ease-in-out infinite; }
+@keyframes rayadh-hero-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rayadh-redesign .platform-hero-image { animation: none; }
+}
+/* Operating model: editorial heading above a row of visual cards. */
+.rayadh-redesign .rayadah-model { display:block; }
+.rayadh-redesign .rayadah-model .rayadah-section-intro { position:relative; top:auto; max-width:none; padding-right:280px; }
+.rayadh-redesign .rayadah-model .rayadah-section-intro h2 { max-width:950px; }
+.rayadh-redesign .rayadah-model .rayadah-section-intro .mini-cta { position:absolute; right:0; top:50%; margin:0; transform:translateY(-50%); }
+.rayadh-redesign .rayadah-model-grid { display:grid!important; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px!important; margin-top:70px; }
+.rayadh-redesign .rayadah-model-card, .rayadh-redesign .rayadah-model-card:not(:first-child) { display:flex!important; flex-direction:column; align-items:stretch; gap:0; min-height:100%!important; padding:0 0 24px!important; border:1px solid rgba(226,228,239,.16)!important; border-radius:20px!important; overflow:hidden; background:#151a2c!important; }
+.rayadh-redesign .rayadah-model-visual { width:100%!important; height:auto!important; aspect-ratio:1.28 / 1; border-radius:0!important; }
+.rayadh-redesign .rayadah-model-visual img { object-fit:contain; }
+.rayadh-redesign .rayadah-model-copy { padding:22px 24px 0!important; }
+@media(max-width:850px) {
+  .rayadh-redesign .rayadah-model .rayadah-section-intro { padding-right:0; }
+  .rayadh-redesign .rayadah-model .rayadah-section-intro .mini-cta { position:static; transform:none; margin-top:30px; }
+  .rayadh-redesign .rayadah-model-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:600px) { .rayadh-redesign .rayadah-model-grid { grid-template-columns:1fr; } }
+.model-showcase { display:grid; grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr); gap:clamp(40px,7vw,120px); align-items:start; margin-top:75px; }
+.model-choices { display:flex; flex-direction:column; }
+.model-choices button { display:grid; grid-template-columns:30px 1fr; gap:20px; width:100%; padding:27px 0; border:0; border-bottom:1px solid rgba(226,228,239,.2); background:transparent; text-align:left; color:inherit; font:inherit; cursor:pointer; }
+.model-choices button:first-child { padding-top:10px; }
+.model-choices button[aria-selected="true"] { border-bottom-color:#55d3ff; }
+.model-choices button img { width:27px; height:27px; object-fit:contain; }
+.model-choices button strong { display:block; font-size:22px; line-height:1.3; font-weight:600; }
+.model-choices button:not([aria-selected="true"]) strong { color:#a7a9b5; }
+.model-description { display:none; max-width:42ch; margin-top:12px; color:#a7a9b5; font-size:15px; line-height:1.65; }
+.model-choices button[aria-selected="true"] .model-description { display:block; }
+.model-choices button:focus-visible { outline:2px solid #55d3ff; outline-offset:4px; }
+.model-showcase-visual { display:grid; place-items:center; overflow:hidden; min-height:500px; aspect-ratio:1.15 / 1; border-radius:20px; border:1px solid rgba(85,211,255,.22); background:radial-gradient(circle at 50% 45%,rgba(39,143,204,.27),transparent 66%),linear-gradient(145deg,#152536,#151a2c); }
+.model-showcase-visual img { width:90%; height:100%; max-height:650px; object-fit:contain; mix-blend-mode:screen; }
+@media(max-width:850px) { .model-showcase { grid-template-columns:1fr; gap:35px; margin-top:50px; } .model-showcase-visual { min-height:0; aspect-ratio:1.2 / 1; } }
+
+.model-showcase-visual { width: 80%; min-height: 0; justify-self: end; }
+@media (max-width: 850px) { .model-showcase-visual { width: 100%; } }
+.model-choices { position:sticky; top:100px; }
+.model-choices button[aria-current="true"] { border-bottom-color:#55d3ff; }
+.model-choices button:not([aria-current="true"]) strong { color:#a7a9b5; }
+.model-choices button[aria-current="true"] strong { color:inherit; }
+.model-choices button[aria-current="true"] .model-description { display:block; }
+.model-visual-stack { display:flex; flex-direction:column; gap:45px; }
+@media(max-width:850px) { .model-choices { position:static; } }
+@media (min-width: 851px) {
+  .model-visual-stack { transform: translateX(35px); }
+}
+.model-showcase-visual { background: radial-gradient(circle at 50% 45%, rgba(39,143,204,.27), transparent 66%), linear-gradient(145deg, #152536, #151a2c); }
+.model-showcase-visual:nth-child(2) img,
+.model-showcase-visual:nth-child(3) img { width: 70%; max-height: 75%; }
+/* Keep the redesign within the same responsive gutters as the page sections. */
+.rayadh-redesign .rayadah-about-intro { padding-inline: var(--page-gutter)!important; }
+.model-showcase > * { min-width: 0; }
+.model-visual-stack { transform: none; min-width: 0; }
+@media (max-width: 767px) {
+  .rayadh-redesign .rayadah-about-intro { padding-inline: 24px!important; }
+}
+/* Decorative glows must not widen the document beyond the viewport. */
+.rayadh-redesign .rayadah-page { overflow-x: clip; }
+/* Recolour the original violet/green illustrations to the Rayadah blue palette. */
+.rayadh-redesign .model-showcase-visual img {
+  filter: grayscale(1) sepia(1) saturate(3) hue-rotate(165deg);
+}
+.rayadh-redesign .model-showcase-visual:nth-child(n+2) img { filter: none; mix-blend-mode: normal; }
+/* Scroll-synchronized operating model, with a softly expanding description. */
+.model-choices button { position:relative; border-bottom:1px solid rgba(226,228,239,.2)!important; }
+.model-choices button::after { content:""; position:absolute; left:0; bottom:-1px; width:100%; height:2px; background:linear-gradient(90deg,#55d3ff,rgba(85,211,255,.25)); transform:scaleX(0); transform-origin:left; transition:transform .5s ease; }
+.model-choices button[aria-current="true"]::after { transform:scaleX(1); }
+.model-choices button strong { transition:color .35s ease; }
+.model-choices .model-description { display:block!important; max-height:0; margin-top:0; overflow:hidden; opacity:0; transform:translateY(-5px); transition:max-height .45s ease, margin-top .45s ease, opacity .3s ease, transform .45s ease; }
+.model-choices button[aria-current="true"] .model-description { max-height:140px; margin-top:12px; opacity:1; transform:translateY(0); }
+@media (prefers-reduced-motion:reduce) { .model-choices button::after,.model-choices button strong,.model-choices .model-description { transition:none; } }
+/* Remove the shared filled hover treatment from operating-model rows. */
+body.rayadh-redesign .model-choices button:not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible) {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+/* Shared black and blue radial gradient for the operating-model cards. */
+.rayadh-redesign .model-showcase-visual {
+  background: radial-gradient(ellipse at 50% 42%, #126ba2 0%, #0b385c 37%, #050b17 76%, #02040a 100%);
+}
+.model-visual-stack { align-items: flex-end; }
+@media (min-width: 851px) {
+  .model-showcase-visual { width: 74%; }
+}
+/* Staggered capability cards. */
+.capability-motion-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; margin-top:80px; padding-bottom:100px; }
+.cap-motion-card { position:relative; min-height:430px; padding:38px; display:flex; flex-direction:column; align-items:flex-start; border:1px solid rgba(85,211,255,.18); border-top:5px solid #55d3ff; background:#111b2b; transform:translateY(var(--card-offset,0px)); will-change:transform; }
+.cap-motion-card img { width:48px; height:48px; object-fit:contain; }
+.cap-motion-card h3 { margin:38px 0 0; color:#f1f1f3; font-size:clamp(25px,2.2vw,36px); line-height:1.12; font-weight:300; letter-spacing:-.04em; }
+.cap-motion-card p { margin:auto 0 24px; padding-top:65px; color:#a8aab6; font-size:15px; line-height:1.7; }
+.cap-motion-card span { color:#55d3ff; font-size:12px; font-weight:700; letter-spacing:.12em; }
+@media(max-width:850px) { .capability-motion-grid { grid-template-columns:repeat(2,minmax(0,1fr)); padding-bottom:30px; } .cap-motion-card { min-height:350px; padding:28px; transform:none!important; } }
+@media(max-width:560px) { .capability-motion-grid { grid-template-columns:1fr; gap:18px; margin-top:45px; } .cap-motion-card { min-height:300px; } }
+@media(prefers-reduced-motion:reduce) { .cap-motion-card { transform:none!important; will-change:auto; } }
+/* A single horizontal row, with staggered vertical motion on larger screens. */
+.capability-motion-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: clamp(260px, 24vw, 360px);
+  grid-template-columns: none;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  padding: 0 0 260px;
+  scrollbar-width: thin;
+  scrollbar-color: #55d3ff #151a2c;
+  scroll-snap-type: x proximity;
+}
+.cap-motion-card { scroll-snap-align: start; }
+@media (max-width:850px) {
+  .capability-motion-grid { grid-template-columns: none; grid-auto-columns: min(76vw, 340px); padding-bottom: 22px; }
+}
+@media (max-width:560px) {
+  .capability-motion-grid { grid-template-columns: none; grid-auto-columns: min(82vw, 320px); }
+}
+/* Scroll-driven sequence: one horizontal track, cards rise one after another. */
+@media (min-width:851px) and (prefers-reduced-motion:no-preference) {
+  .capability-motion-stage { height: 430vh; position:relative; margin-top:80px; }
+  .capability-motion-pin { position:sticky; top:10vh; height:80vh; overflow:hidden; display:flex; align-items:center; }
+  .capability-motion-grid { overflow:visible; width:max-content; margin:0; padding:0; display:grid; grid-auto-flow:column; grid-auto-columns:clamp(280px,27vw,400px); gap:28px; will-change:transform; }
+  .cap-motion-card { transform:translateY(420px); opacity:0; }
+  .cap-motion-card:first-child { transform:none; opacity:1; }
+}
+@media(max-width:850px), (prefers-reduced-motion:reduce) {
+  .capability-motion-stage { height:auto; }
+  .capability-motion-pin { position:static; overflow:visible; }
+}
+@media (min-width:851px) and (prefers-reduced-motion:no-preference) {
+  .capability-motion-stage { margin-top: 0; }
+  .capability-motion-pin { align-items: flex-start; padding-top: 36px; }
+}
+.cap-motion-card { min-height: 435px; }
+@media (min-width:851px) and (prefers-reduced-motion:no-preference) {
+  .capability-motion-grid { grid-auto-columns: clamp(285px, calc(27vw + 5px), 405px); }
+}
+body.rayadh-redesign .model-choices button:not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible) {
+  border-bottom-color: rgba(226,228,239,.2) !important;
+}
+
+.cap-gradient-icon { display:block; width:48px; height:48px; flex:none; background:linear-gradient(135deg,#a4edff 0%,#55d3ff 45%,#0877c5 100%); -webkit-mask:var(--icon-url) center / contain no-repeat; mask:var(--icon-url) center / contain no-repeat; }
+/* Rounded, image-backed strengths strip below the hero. */
+.rayadh-redesign .rayadah-hero + .rayadah-trust-strip {
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  width:calc(100% - 2 * var(--page-gutter));
+  max-width: none!important;
+  margin:56px auto 0!important;
+  padding:32px 0!important;
+  overflow:hidden;
+  border:1px solid rgba(85,211,255,.2);
+  border-radius:24px;
+  background:linear-gradient(90deg,rgba(5,12,24,.76),rgba(7,17,31,.84)),url('assets/rayadah-cloud-background.png') center / cover no-repeat!important;
+}
+.rayadh-redesign .rayadah-trust-strip .rayadah-trust-item,
+.rayadh-redesign .rayadah-trust-strip .rayadah-trust-item:nth-child(n) {
+  min-height:150px;
+  padding:16px clamp(20px,2.3vw,42px)!important;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  gap:18px;
+  background:transparent!important;
+  border:0!important;
+  border-right:1px solid rgba(226,228,239,.2)!important;
+  box-shadow:none!important;
+}
+.rayadh-redesign .rayadah-trust-strip .rayadah-trust-item:last-child { border-right:0!important; }
+.rayadh-redesign .rayadah-trust-strip .rayadah-trust-item > img { width:32px!important; height:32px!important; }
+@media(max-width:850px) {
+  .rayadh-redesign .rayadah-hero + .rayadah-trust-strip { grid-template-columns:repeat(2,minmax(0,1fr))!important; padding:18px 0!important; }
+  .rayadh-redesign .rayadah-trust-strip .rayadah-trust-item:nth-child(2) { border-right:0!important; }
+  .rayadh-redesign .rayadah-trust-strip .rayadah-trust-item:nth-child(-n+2) { border-bottom:1px solid rgba(226,228,239,.2)!important; }
+}
+@media(max-width:480px) {
+  .rayadh-redesign .rayadah-hero + .rayadah-trust-strip { grid-template-columns:1fr!important; }
+  .rayadh-redesign .rayadah-trust-strip .rayadah-trust-item:nth-child(n) { min-height:100px; border-right:0!important; border-bottom:1px solid rgba(226,228,239,.2)!important; }
+  .rayadh-redesign .rayadah-trust-strip .rayadah-trust-item:last-child { border-bottom:0!important; }
+}
+/* Clean gradient hero for the redesigned page. */
+.rayadh-redesign .rayadah-hero { background: radial-gradient(ellipse at 78% 48%, #123f60 0%, #101f35 36%, #111626 75%)!important; }
+.rayadh-redesign .rayadah-hero > .rayadah-banner-background { display:none!important; }
+.rayadh-redesign .rayadah-hero::before { background:linear-gradient(180deg,rgba(17,22,38,.12),rgba(17,22,38,.38))!important; }
+.rayadh-redesign .rayadah-hero { background: #031226 url('assets/rayadhcloud-banner-gradient.png') center / cover no-repeat!important; }
+.rayadh-redesign .rayadah-hero::before { background:linear-gradient(90deg,rgba(3,9,20,.25),transparent 65%)!important; }
+.rayadh-redesign .platform-hero-image { animation: none; transform: none; }
+.rayadh-redesign .rayadah-hero::before {
+  background: linear-gradient(180deg, transparent 48%, rgba(17,22,38,.25) 72%, #111626 100%), linear-gradient(90deg,rgba(3,9,20,.25),transparent 65%)!important;
+}
+/* Extend the existing banner artwork below the hero and fade it into the page. */
+.rayadh-redesign .rayadah-hero { overflow:visible; background:none!important; isolation:isolate; }
+.rayadh-redesign .rayadah-hero::before {
+  display:block!important;
+  position:absolute;
+  inset:0 0 -240px!important;
+  z-index:-1;
+  background:linear-gradient(to bottom, transparent 65%, #151a2c 100%), url('assets/rayadhcloud-banner-gradient.png') center top / 100% 100% no-repeat!important;
+  pointer-events:none;
+}
+.rayadh-redesign .rayadah-hero::before { z-index:0!important; }
+.rayadh-redesign .rayadah-hero::before { opacity:1!important; mask-image:none!important; -webkit-mask-image:none!important; filter:none!important; }
+.rayadh-redesign .rayadah-hero + .rayadah-trust-strip { background:linear-gradient(90deg,rgba(3,10,20,.55),rgba(3,10,20,.38),rgba(3,10,20,.55)),url('assets/rayadhcloud-strip-background.png') center 70% / cover no-repeat!important; }
+.rayadh-redesign .rayadah-hero + .rayadah-trust-strip { background:linear-gradient(90deg,rgba(3,10,20,.38),rgba(3,10,20,.32),rgba(3,10,20,.38)),url('assets/rayadhcloud-strip-3d.png') center 70% / cover no-repeat!important; }
+.rayadh-redesign .rayadah-trust-strip::before { content:""; position:absolute; inset:0; background:rgba(4,13,26,.12); backdrop-filter:blur(2px); pointer-events:none; }
+.rayadh-redesign .rayadah-trust-strip .rayadah-trust-item { position:relative; z-index:1; }
+.rayadh-redesign .rayadah-hero + .rayadah-trust-strip { background-position:center, center 85%!important; }
+.rayadh-redesign .rayadah-hero + .rayadah-trust-strip::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  border:2px solid transparent;
+  border-radius:inherit;
+  background:conic-gradient(from var(--strip-glow-angle, 0deg), transparent 0deg, transparent 290deg, rgba(85,211,255,.1) 315deg, #55d3ff 340deg, transparent 360deg) border-box;
+  -webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0) border-box;
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0) border-box;
+  mask-composite:exclude;
+  pointer-events:none;
+  z-index:2;
+  animation:rayadh-strip-glow 6s linear infinite;
+}
+@property --strip-glow-angle { syntax:'<angle>'; initial-value:0deg; inherits:false; }
+@keyframes rayadh-strip-glow { to { --strip-glow-angle:360deg; } }
+@media(prefers-reduced-motion:reduce) { .rayadh-redesign .rayadah-hero + .rayadah-trust-strip::after { animation:none; } }
+.rayadh-redesign .rayadah-hero + .rayadah-trust-strip::after {
+  border-width:1px;
+  background:conic-gradient(from var(--strip-glow-angle, 0deg), transparent 0deg, transparent 220deg, rgba(85,211,255,.08) 260deg, rgba(85,211,255,.65) 320deg, #55d3ff 340deg, transparent 360deg) border-box;
+}
+.rayadh-redesign .rayadah-hero + .rayadah-trust-strip::after {
+  inset:auto;
+  top:0;
+  left:0;
+  width:120px;
+  height:2px;
+  border:0;
+  border-radius:0;
+  background:linear-gradient(90deg, transparent, rgba(85,211,255,.9), transparent);
+  -webkit-mask:none;
+  mask:none;
+  offset-path:inset(1px round 24px);
+  offset-rotate:auto;
+  filter:drop-shadow(0 0 3px #55d3ff);
+  animation:rayadh-strip-travel 6s linear infinite;
+}
+@keyframes rayadh-strip-travel { from { offset-distance:0%; } to { offset-distance:100%; } }
+@media(prefers-reduced-motion:reduce) { .rayadh-redesign .rayadah-hero + .rayadah-trust-strip::after { animation:none; } }
+.rayadh-redesign .rayadah-hero + .rayadah-trust-strip::after { width:220px; animation-duration:10s; }
+.rayadh-redesign .rayadah-hero + .rayadah-trust-strip::after { animation-duration:16s; }
+.rayadh-redesign .rayadah-trust-strip::before { backdrop-filter:none; -webkit-backdrop-filter:none; }
+.rayadh-redesign .rayadah-trust-strip::before { background:linear-gradient(90deg,rgba(4,12,26,.55),rgba(5,22,42,.2) 50%,rgba(4,12,26,.55)); }
+.rayadh-redesign .rayadah-trust-strip::before { background:linear-gradient(90deg,rgba(4,12,26,.7),rgba(5,22,42,.38) 50%,rgba(4,12,26,.7)); }
+.strip-gradient-icon { display:block; flex:none; width:32px; height:32px; background:linear-gradient(135deg,#b6f1ff 0%,#55d3ff 48%,#0877c5 100%); -webkit-mask:var(--icon-url) center / contain no-repeat; mask:var(--icon-url) center / contain no-repeat; }
+@media (min-width:1100px) {
+  .rayadh-redesign .rayadah-trust-copy strong { white-space:nowrap; font-size:clamp(15px, 1.2vw, 22px); }
+}
+@media (min-width:1100px) {
+  .rayadh-redesign .rayadah-trust-copy strong { font-size:clamp(17px, 1.35vw, 24px); }
+}
+.rayadh-redesign .rayadah-hero + .rayadah-trust-strip::after { animation:rayadh-strip-travel 16s linear infinite, rayadh-strip-corners 16s linear infinite; }
+@keyframes rayadh-strip-corners {
+  0%, 40%, 50%, 90%, 100% { opacity:0; }
+  4%, 36%, 54%, 86% { opacity:1; }
+}
+@media(prefers-reduced-motion:reduce) { .rayadh-redesign .rayadah-hero + .rayadah-trust-strip::after { animation:none; } }
+.model-gradient-icon { display:block; width:27px; height:27px; background:linear-gradient(135deg,#b6f1ff 0%,#55d3ff 48%,#0877c5 100%); -webkit-mask:var(--icon-url) center / contain no-repeat; mask:var(--icon-url) center / contain no-repeat; }
+.rayadh-redesign .rayadah-capabilities {
+  width:calc(100% - 2 * var(--page-gutter));
+  margin-inline:auto;
+  padding-inline:clamp(24px, 4vw, 64px)!important;
+  border:1px solid rgba(85,211,255,.15);
+  border-radius:28px;
+  background:linear-gradient(145deg,#111d30,#101827 65%,#10243a)!important;
+}
+.rayadh-redesign .rayadah-capabilities {
+  width:calc(100% - 32px);
+  border:0;
+  border-radius:32px;
+  background:radial-gradient(ellipse 42% 28% at 92% 3%,rgba(22,115,168,.4),transparent 72%),radial-gradient(ellipse 38% 25% at 4% 92%,rgba(18,113,165,.36),transparent 72%),#101522!important;
+}
+@media(max-width:600px) { .rayadh-redesign .rayadah-capabilities { width:calc(100% - 24px); border-radius:24px; } }
+@media(min-width:851px) { .rayadh-redesign .rayadah-capabilities { width:calc(100% - 100px); } }
+.rayadh-redesign .rayadah-capabilities { background:#061831 url('assets/rayadhcloud-services-gradient.png') center / cover no-repeat!important; }
+@media(min-width:851px) {
+  body.rayadh-redesign #capabilities.rayadah-capabilities { width:calc(100% - 100px)!important; margin-left:50px!important; margin-right:50px!important; }
+}
+@media(max-width:850px) {
+  body.rayadh-redesign #capabilities.rayadah-capabilities { width:calc(100% - 32px)!important; margin-left:16px!important; margin-right:16px!important; }
+}
+.rayadh-redesign .rayadah-capabilities { background:linear-gradient(135deg,rgba(18,68,107,.28),rgba(20,101,155,.24)),url('assets/rayadhcloud-services-gradient.png') center / cover no-repeat!important; }
+body.rayadh-redesign #capabilities.rayadah-capabilities { width:100%!important; margin-inline:0!important; border:0!important; border-radius:0!important; background:transparent!important; padding-inline:max(var(--page-gutter),6vw)!important; }
+@media(max-width:767px) { body.rayadh-redesign #capabilities.rayadah-capabilities { padding-inline:24px!important; } }
+body.rayadh-redesign #capabilities.rayadah-capabilities {
+  background:radial-gradient(ellipse at 72% 42%,#103d63 0%,#10243c 35%,#111626 78%) fixed!important;
+}
+/* Cloud journey: a full-width sequence with clear visual steps. */
+.rayadh-redesign .rayadah-journey-editorial { width:100%; max-width:none!important; }
+.rayadh-redesign .rayadah-journey-editorial-heading { max-width:900px; }
+.rayadh-redesign .rayadah-journey-editorial-content { width:100%; max-width:none!important; margin-top:48px!important; }
+.rayadh-redesign .rayadah-journey-lead { max-width:700px; }
+.rayadh-redesign .rayadah-journey-list { width:100%; max-width:none!important; margin-top:60px!important; display:grid!important; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0!important; border-top:1px solid rgba(85,211,255,.3); }
+.rayadh-redesign .rayadah-journey-list li { position:relative; min-width:0; padding:30px 28px 22px 0!important; border:0!important; }
+.rayadh-redesign .rayadah-journey-list li::before { content:""; display:block; position:absolute; top:-5px; left:0; width:9px; height:9px; border-radius:50%; background:#55d3ff; box-shadow:0 0 14px rgba(85,211,255,.6); }
+.rayadh-redesign .rayadah-journey-list li button { display:flex; align-items:center; gap:12px; width:auto; padding:0; background:none!important; border:0!important; box-shadow:none!important; }
+.rayadh-redesign .rayadah-journey-list li p { display:block!important; max-width:24ch; margin:18px 0 0; opacity:1!important; }
+@media(max-width:850px) { .rayadh-redesign .rayadah-journey-list { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:32px!important; } }
+@media(max-width:480px) { .rayadh-redesign .rayadah-journey-list { grid-template-columns:1fr; } }
+.rayadh-redesign .rayadah-journey-preview { display:block!important; margin-top:42px; width:100%; }
+.rayadh-redesign .rayadah-journey-editorial-heading { max-width:none; }
+.rayadh-redesign .rayadah-journey-network { width:min(100%, 1000px); margin-inline:auto; }
+/* Circular cloud journey inspired by the reference process section. */
+.journey-orbit-heading { text-align:center; max-width:1000px; margin:0 auto; }
+.journey-orbit-heading h2 { margin:27px 0 0; color:#f1f1f3; font-size:clamp(45px,5vw,78px); line-height:.99; letter-spacing:-3.5px; font-weight:300; }
+.journey-orbit-heading p { max-width:700px; margin:28px auto 0; color:#a8aab6; font-size:15px; line-height:1.72; }
+.journey-orbit-layout { position:relative; max-width:1500px; min-height:720px; margin:70px auto 0; display:grid; place-items:center; }
+.journey-orbit-art { position:relative; width:min(42vw,590px); aspect-ratio:1; display:grid; place-items:center; background:radial-gradient(circle,rgba(21,126,192,.25),rgba(15,50,84,.12) 50%,transparent 72%); }
+.journey-orbit-ring { position:absolute; border:1px solid rgba(117,201,239,.24); border-radius:50%; inset:0; }
+.journey-orbit-ring--inner { inset:16.5%; }
+.journey-orbit-art img { width:34%; height:auto; object-fit:contain; }
+.orbit-number { position:absolute; color:#55d3ff; font-size:14px; opacity:.8; }
+.orbit-number--one { top:6%; left:50%; transform:translateX(-50%); }.orbit-number--two { right:6%; top:50%; transform:translateY(-50%); }.orbit-number--three { bottom:6%; left:50%; transform:translateX(-50%); }.orbit-number--four { left:6%; top:50%; transform:translateY(-50%); }
+.journey-orbit-steps { position:absolute; inset:0; margin:0; padding:0; list-style:none; pointer-events:none; }
+.journey-orbit-steps li { position:absolute; width:min(24%,300px); min-height:145px; padding:24px; border:1px solid rgba(85,211,255,.22); border-radius:18px; background:linear-gradient(135deg,rgba(17,32,50,.95),rgba(14,29,49,.8)); opacity:1; }
+.journey-orbit-steps li:nth-child(1){left:0;top:10%}.journey-orbit-steps li:nth-child(2){right:0;top:25%}.journey-orbit-steps li:nth-child(3){right:0;bottom:10%}.journey-orbit-steps li:nth-child(4){left:0;bottom:10%}
+.journey-orbit-steps li span { color:#55d3ff; font-size:13px; }.journey-orbit-steps h3 { margin:12px 0 8px; color:#f1f1f3; font-size:22px; font-weight:600; }.journey-orbit-steps p { margin:0; color:#a8aab6; font-size:15px; line-height:1.6; }
+@media(max-width:850px) { .journey-orbit-layout { min-height:0; display:flex; flex-direction:column; margin-top:45px; gap:30px; }.journey-orbit-art { width:min(78vw,520px); }.journey-orbit-steps { position:static; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; width:100%; }.journey-orbit-steps li:nth-child(n) { position:static; width:auto; min-height:130px; } }
+@media(max-width:480px) { .journey-orbit-steps { grid-template-columns:1fr; }.journey-orbit-heading h2 { letter-spacing:-2px; } }
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  .journey-orbit-stage { height:340vh; position:relative; }
+  .journey-orbit-layout { position:sticky; top:0; height:100vh; min-height:0; margin-top:0; }
+  .journey-orbit-steps li { opacity:.16; transform:translateY(12px); transition:opacity .45s ease,transform .45s ease,border-color .45s ease; }
+  .journey-orbit-steps li.is-active { opacity:1; transform:translateY(0); border-color:rgba(85,211,255,.6); }
+  .orbit-number { opacity:.25; transition:opacity .45s ease,text-shadow .45s ease; }
+  .orbit-number.is-active { opacity:1; text-shadow:0 0 16px #55d3ff; }
+  .journey-orbit-ring--inner { transform:rotate(calc(var(--journey-progress,0) * 180deg)); border-top-color:#55d3ff; transition:transform .12s linear; }
+}
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  .journey-orbit-art::before { content:""; position:absolute; inset:0; border-radius:50%; background:conic-gradient(from 0deg,rgba(85,211,255,.18) 0deg,rgba(85,211,255,.18) calc(var(--journey-progress,0) * 360deg),transparent calc(var(--journey-progress,0) * 360deg),transparent 360deg); -webkit-mask:radial-gradient(circle,transparent 0 66.4%,#000 66.7%); mask:radial-gradient(circle,transparent 0 66.4%,#000 66.7%); }
+  .journey-orbit-ring--inner { transform:none; border-top-color:rgba(117,201,239,.24); }
+  .journey-orbit-steps li { opacity:0; transform:translateY(20px); }
+  .journey-orbit-steps li.is-active { opacity:1; transform:translateY(0); }
+}
+.journey-orbit-steps li { text-align:center; padding:0; overflow:hidden; }
+.journey-orbit-steps li span,.journey-orbit-steps li h3 { display:inline; font-size:15px; font-weight:700; }
+.journey-orbit-steps li h3::after { content:""; display:block; border-bottom:1px dashed rgba(117,201,239,.22); margin:16px 0; }
+.journey-orbit-steps li p { padding:0 22px 20px; }
+.journey-orbit-steps li span { display:inline-block; padding-top:20px; }
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  .journey-orbit-steps li { opacity:var(--step-reveal,0); transform:translateY(calc((1 - var(--step-reveal,0)) * 55px)); transition:none; }
+}
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  .journey-orbit-art::before {
+    background:conic-gradient(from 0deg,rgba(3,12,27,.75) 0deg,rgba(3,12,27,.75) calc(var(--journey-progress,0) * 360deg),rgba(16,70,113,.32) calc(var(--journey-progress,0) * 360deg),rgba(16,70,113,.32) 360deg);
+  }
+}
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  .journey-orbit-art::before { -webkit-mask:radial-gradient(circle closest-side,transparent 0 66.4%,#000 66.7%); mask:radial-gradient(circle closest-side,transparent 0 66.4%,#000 66.7%); }
+}
+.journey-orbit-art img { filter:grayscale(1) sepia(1) saturate(3) hue-rotate(165deg); }
+.journey-orbit-steps li span { margin-right:5px; }
+.journey-orbit-steps li {
+  width:min(24%,300px);
+  min-height:130px;
+  padding:0;
+  border:1px solid rgba(218,225,239,.42);
+  border-radius:20px;
+  background:radial-gradient(ellipse at 100% 100%,rgba(11,78,137,.65),transparent 65%),#080f1d;
+  text-align:center;
+  overflow:hidden;
+}
+.journey-orbit-steps li span,.journey-orbit-steps li h3 { font-size:14px; font-weight:700; text-transform:uppercase; color:#f1f1f3; }
+.journey-orbit-steps li span { padding-top:18px; margin-right:4px; }
+.journey-orbit-steps li h3::after { margin:16px 0 0; border-bottom:1px dashed rgba(218,225,239,.24); }
+.journey-orbit-steps li p { padding:18px 24px 20px; color:#e0e3e9; font-size:14px; line-height:1.3; }
+@media(max-width:850px) { .journey-orbit-steps li:nth-child(n) { width:auto; } }
+.journey-orbit-art { background:radial-gradient(circle,rgba(22,143,219,.48) 0%,rgba(15,86,150,.28) 35%,rgba(12,48,88,.13) 60%,transparent 76%); }
+.journey-orbit-art { isolation:isolate; }
+.journey-orbit-art::after { content:""; position:absolute; inset:-42%; z-index:-1; border-radius:50%; background:radial-gradient(circle,rgba(25,135,210,.35) 0%,rgba(16,82,150,.2) 28%,rgba(14,52,105,.09) 48%,transparent 70%); filter:blur(32px); pointer-events:none; }
+.journey-orbit-layout::before { content:""; position:absolute; left:50%; top:50%; width:min(95vw,1000px); aspect-ratio:1; transform:translate(-50%,-50%); background:radial-gradient(circle,rgba(23,141,224,.48) 0%,rgba(17,96,170,.3) 32%,rgba(13,62,119,.14) 52%,transparent 72%); filter:blur(30px); pointer-events:none; z-index:0; }
+.journey-orbit-art { z-index:1; }
+.journey-orbit-steps { z-index:2; }
+.journey-orbit-layout::before { background:radial-gradient(circle,rgba(23,141,224,.2) 0%,rgba(17,96,170,.13) 32%,rgba(13,62,119,.06) 52%,transparent 72%); }
+.journey-orbit-art { background:radial-gradient(circle,rgba(22,143,219,.22) 0%,rgba(15,86,150,.14) 35%,rgba(12,48,88,.07) 60%,transparent 76%); }
+.journey-orbit-art::after { opacity:.4; }
+/* Refine the journey's initial contrast and progressive ring sweep. */
+.rayadh-redesign .journey-orbit-section { background:#080e1c!important; }
+.journey-orbit-layout::before { background:radial-gradient(circle,rgba(20,91,155,.13) 0%,rgba(14,60,115,.09) 38%,transparent 70%); filter:blur(38px); }
+.journey-orbit-art { background:radial-gradient(circle,rgba(17,66,118,.2),rgba(12,35,72,.12) 45%,transparent 74%); }
+.journey-orbit-art::after { opacity:.16; }
+.journey-orbit-ring { border-color:rgba(164,190,221,.17); }
+.journey-orbit-art img { width:27%; filter:grayscale(1) sepia(1) saturate(2.1) hue-rotate(165deg) brightness(.8); }
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  .journey-orbit-art::before { background:conic-gradient(from 0deg,rgba(3,9,22,.76) 0deg,rgba(3,9,22,.76) calc(var(--journey-progress,0) * 360deg),transparent calc(var(--journey-progress,0) * 360deg),transparent 360deg); }
+  .orbit-number { opacity:.16; color:#a9dfff; text-shadow:none; }
+  .orbit-number.is-active { opacity:.95; text-shadow:0 0 10px rgba(85,211,255,.3); }
+}
+.journey-orbit-layout::before { background:radial-gradient(circle,rgba(20,116,200,.34) 0%,rgba(14,78,151,.22) 38%,transparent 70%); }
+.journey-orbit-layout::before {
+  width:min(115vw,1400px);
+  background:radial-gradient(circle,rgba(11,83,165,.42) 0%,rgba(10,63,135,.32) 26%,rgba(9,41,94,.18) 48%,rgba(8,20,47,.06) 66%,transparent 76%);
+  filter:blur(28px);
+}
+.rayadh-redesign .journey-orbit-section { background:transparent!important; }
+.journey-orbit-layout::before {
+  width:min(120vw,1450px);
+  background:radial-gradient(circle,rgba(19,112,190,.42) 0%,rgba(15,75,145,.3) 24%,rgba(14,48,100,.17) 45%,rgba(17,27,53,.06) 62%,transparent 74%);
+  filter:blur(36px);
+}
+.journey-centre-icon { display:block; position:relative; z-index:1; width:clamp(85px,10vw,145px); aspect-ratio:1; background:linear-gradient(135deg,#e8fbff,#55d3ff 58%,#1689cf); -webkit-mask:url('assets/icons/cloud-operations.svg') center / contain no-repeat; mask:url('assets/icons/cloud-operations.svg') center / contain no-repeat; }
+.journey-orbit-art img.journey-centre-symbol { width:clamp(100px,10vw,150px); height:auto; filter:drop-shadow(0 0 14px rgba(85,211,255,.25)); position:relative; z-index:1; }
+.journey-orbit-layout::before {
+  width:min(125vw,1500px);
+  background:radial-gradient(ellipse at center,rgba(36,155,215,.55) 0%,rgba(20,111,182,.42) 30%,rgba(15,69,141,.28) 52%,rgba(14,37,92,.12) 72%,transparent 83%);
+  filter:blur(32px);
+}
+.journey-orbit-heading { position:relative; z-index:3; background:#151a2c; }
+.journey-orbit-heading { background:transparent; }
+.journey-orbit-layout::before { width:min(90vw,1050px); }
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  .journey-orbit-art::before { background:conic-gradient(from 0deg,rgba(12,38,69,.48) 0deg,rgba(12,38,69,.48) calc(var(--journey-progress,0) * 360deg),transparent calc(var(--journey-progress,0) * 360deg),transparent 360deg); }
+}
+.journey-orbit-steps li { background:radial-gradient(ellipse at 100% 100%,rgba(19,93,150,.5),transparent 65%),#102039; }
+.journey-centre-icon { background:#fff; }
+body.rayadh-redesign #faqs.rayadah-faqs {
+  width:calc(100% - 100px)!important;
+  margin-inline:50px!important;
+  border-radius:32px;
+  overflow:hidden;
+  background:radial-gradient(ellipse 95% 36% at 50% -8%,rgba(43,153,224,.85) 0%,rgba(19,92,161,.55) 38%,rgba(9,22,42,.12) 75%,transparent 100%),#0c1424!important;
+}
+@media(max-width:850px) { body.rayadh-redesign #faqs.rayadah-faqs { width:calc(100% - 32px)!important; margin-inline:16px!important; border-radius:24px; } }
+body.rayadh-redesign #faqs.rayadah-faqs {
+  background:radial-gradient(ellipse 95% 36% at 50% -8%,rgba(43,153,224,.85) 0%,rgba(19,92,161,.55) 38%,rgba(9,22,42,.12) 75%,transparent 100%),linear-gradient(to bottom,#0c1424 0%,#101929 65%,#151a2c 100%)!important;
+}
+body.rayadh-redesign #faqs.rayadah-faqs {
+  background:radial-gradient(ellipse 95% 36% at 50% -8%,rgba(43,153,224,.85) 0%,rgba(19,92,161,.55) 38%,rgba(9,22,42,.12) 75%,transparent 100%),linear-gradient(to bottom,#0c1424 0%,#111827 38%,#141a2b 70%,#151a2c 90%)!important;
+}
+@media(min-width:851px) { body.rayadh-redesign #faqs.rayadah-faqs { width:calc(100% - 60px)!important; margin-inline:30px!important; } }
+body.rayadh-redesign #faqs.rayadah-faqs {
+  background:radial-gradient(ellipse 105% 46% at 50% -8%,rgba(53,174,238,.95) 0%,rgba(20,105,182,.7) 38%,rgba(9,37,70,.18) 75%,transparent 100%),linear-gradient(to bottom,#0c1424 0%,#111827 38%,#141a2b 70%,#151a2c 90%)!important;
+}
+.cap-motion-card { border-radius:20px; overflow:hidden; }
+.rayadh-redesign .rayadah-calculator { background:linear-gradient(135deg,#1a2c40 0%,#152438 46%,#102f49 100%)!important; }
+.rayadh-redesign .rayadah-calculator { background:radial-gradient(ellipse at 100% 100%,rgba(35,150,220,.38),transparent 52%),linear-gradient(135deg,#1a2c40 0%,#152438 46%,#102f49 100%)!important; }
+body.rayadh-redesign #capabilities.rayadah-capabilities {
+  background-image:linear-gradient(to bottom,transparent calc(100% - 260px),#151a2c 100%),radial-gradient(ellipse at 72% 42%,#103d63 0%,#10243c 35%,#111626 78%)!important;
+  background-attachment:scroll,fixed!important;
+  background-size:100% 100%,cover!important;
+}
+@media(min-width:851px) { .model-showcase-visual { width:68%; } }
+@media(min-width:851px) {
+  .rayadh-redesign .rayadah-capabilities { padding-bottom:35px!important; }
+  .rayadh-redesign .rayadah-calculator-section { padding-top:45px!important; }
+}
+.rayadh-redesign .rayadah-calculator { background:radial-gradient(ellipse at 100% 100%,rgba(35,150,220,.18),transparent 52%),linear-gradient(135deg,#182536 0%,#152132 46%,#142a3e 100%)!important; }
+.rayadh-footer-background { display:flow-root; background:linear-gradient(to bottom,#151a2c 0%,rgba(21,26,44,.35) 28%,rgba(7,18,36,.18) 100%),url('assets/rayadhcloud-banner-gradient.png') center / cover no-repeat; }
+body.rayadh-redesign .rayadah-contact::after { display:none!important; }
+.rayadh-footer-background { padding:120px 0 80px; background:linear-gradient(to bottom,#151a2c 0%,rgba(21,26,44,.55) 16%,rgba(5,15,32,.08) 46%),url('assets/rayadhcloud-banner-gradient.png') center bottom / cover no-repeat; }
+body.rayadh-redesign .rayadh-footer-background .site-footer { margin:0 auto; }
+body.rayadh-redesign .footer-backdrop { display:none!important; }
+.rayadh-footer-background { position:relative; margin-top:-220px; padding-top:340px; }
+body.rayadh-redesign .rayadah-contact { position:relative; z-index:1; }
+.rayadh-footer-background { background:linear-gradient(to bottom,#151a2c 0%,rgba(21,26,44,.5) 16%,rgba(5,24,50,.08) 46%),radial-gradient(ellipse at 50% 75%,rgba(18,132,211,.38),transparent 70%),url('assets/rayadhcloud-banner-gradient.png') center bottom / cover no-repeat; }
+body.rayadh-redesign .rayadh-footer-background .site-footer { background:#151a2c!important; }
+.rayadh-footer-background { background:linear-gradient(to bottom,#151a2c 0%,rgba(21,26,44,.45) 15%,transparent 45%),radial-gradient(ellipse at 55% 80%,rgba(35,155,225,.55),rgba(12,76,142,.35) 48%,rgba(4,30,66,.2) 78%),url('assets/rayadhcloud-banner-gradient.png') center bottom / cover no-repeat; }
+.rayadh-footer-background { background:linear-gradient(to bottom,#151a2c 0%,rgba(21,26,44,.45) 15%,transparent 45%),radial-gradient(ellipse at 50% 85%,rgba(85,211,255,.6),rgba(27,145,213,.38) 35%,rgba(5,49,91,.2) 75%,transparent 90%),url('assets/rayadhcloud-banner-gradient.png') center bottom / cover no-repeat; }
+body.rayadh-redesign .rayadh-footer-background .site-footer { background:linear-gradient(135deg,#10283c 0%,#12344c 55%,#17465f 100%)!important; }
+body.rayadh-redesign .rayadah-contact .contact-wrap { background:radial-gradient(ellipse at 100% 0%,rgba(35,150,215,.5),transparent 48%),radial-gradient(ellipse at 0% 100%,rgba(25,132,205,.42),transparent 50%),#0b1b2d!important; border:1px solid rgba(85,211,255,.22); border-radius:24px; }
+body.rayadh-redesign .rayadah-contact .contact-wrap {
+  background:radial-gradient(ellipse 58% 72% at 100% 0%,rgba(113,193,220,.58) 0%,rgba(20,106,170,.48) 38%,transparent 78%),radial-gradient(ellipse 62% 80% at 0% 100%,rgba(120,191,214,.52) 0%,rgba(14,105,175,.48) 38%,transparent 78%),#06101c!important;
+}
+body.rayadh-redesign .rayadah-contact .contact-wrap {
+  background:radial-gradient(ellipse 48% 70% at 100% 0%,rgba(155,225,249,.72) 0%,rgba(32,146,213,.55) 28%,rgba(9,62,112,.3) 52%,transparent 78%),radial-gradient(ellipse 55% 75% at 0% 100%,rgba(156,224,245,.65) 0%,rgba(27,139,207,.52) 28%,rgba(9,57,110,.3) 55%,transparent 80%),#050d18!important;
+}
+body.rayadh-redesign .rayadah-contact .contact-wrap {
+  background-size:150% 150%,150% 150%,auto!important;
+  animation:rayadh-contact-gradient-drift 12s ease-in-out infinite alternate;
+}
+@keyframes rayadh-contact-gradient-drift {
+  0% { background-position:100% 0%,0% 100%,center; }
+  100% { background-position:65% 35%,35% 65%,center; }
+}
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign .rayadah-contact .contact-wrap { animation:none; } }
+/* Keep the animated highlights visible inside the contact panel. */
+body.rayadh-redesign .rayadah-contact .contact-wrap { position:relative; isolation:isolate; overflow:hidden; background:#06101c!important; animation:none; padding-block:40px!important; }
+body.rayadh-redesign .rayadah-contact .contact-wrap::before { content:""; position:absolute; inset:-12%; z-index:-1; pointer-events:none; background:radial-gradient(ellipse 52% 70% at 95% 8%,rgba(155,225,249,.68),rgba(32,146,213,.45) 30%,transparent 75%),radial-gradient(ellipse 55% 75% at 5% 92%,rgba(156,224,245,.62),rgba(27,139,207,.45) 30%,transparent 76%); animation:contact-glow-move 12s ease-in-out infinite alternate; }
+@keyframes contact-glow-move { from { transform:translate(-3%,2%); } to { transform:translate(3%,-2%); } }
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign .rayadah-contact .contact-wrap::before { animation:none; } }
+body.rayadh-redesign .rayadah-contact .contact-wrap { background:linear-gradient(rgba(5,15,30,.26),rgba(5,15,30,.26)),url('assets/rayadhcloud-contact-background.png') center / cover no-repeat!important; }
+body.rayadh-redesign .rayadah-contact .contact-wrap::before { display:none; }
+body.rayadh-redesign .rayadah-contact .contact-form { background:rgba(12,31,51,.42)!important; backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border:1px solid rgba(192,232,255,.2)!important; box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 18px 50px rgba(0,8,22,.18); }
+.rayadh-contact-copy { text-align:left; }
+.rayadh-contact-copy h2 { margin:24px 0 0; }
+.rayadh-contact-copy p { margin:24px 0 0; color:#aaaab4; line-height:1.6; }
+@media(min-width:1001px) {
+  body.rayadh-redesign .rayadah-contact .contact-wrap { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-rows:auto; align-items:center; gap:clamp(30px,4vw,70px); }
+  body.rayadh-redesign .rayadh-contact .rayadh-contact-copy { grid-column:1; grid-row:1; align-self:center; }
+  body.rayadh-redesign .rayadah-contact .contact-form { grid-column:2; grid-row:1; margin:0; align-self:center; }
+}
+body.rayadh-redesign .rayadah-contact .contact-wrap { padding-block:24px!important; }
+
+@media (min-width:1001px) {
+  body.rayadh-redesign .rayadah-contact .contact-wrap { grid-template-areas:none; }
+}
+
+@media (min-width:1001px) {
+  body.rayadh-redesign .rayadah-contact .contact-wrap { padding-right:24px!important; }
+}
+
+body.rayadh-redesign .rayadh-footer-background .site-footer { background:transparent!important; }
+
+body.rayadh-redesign .rayadh-footer-background .site-footer::before,
+body.rayadh-redesign .rayadh-footer-background .site-footer::after { display:none; }
+
+body.rayadh-redesign .rayadh-footer-background .site-footer { box-shadow:none!important; border:0; border-radius:0; }
+
+body.rayadh-redesign .rayadh-footer-background .site-footer { background:linear-gradient(135deg,#10283c 0%,#12344c 55%,#17465f 100%)!important; border-radius:30px; }
+
+body.rayadh-redesign .rayadh-footer-background .site-footer { width:100%!important; max-width:none; border-radius:0; padding-inline:var(--page-gutter); }
+
+body.rayadh-redesign .rayadh-footer-background .site-footer { background:#0b1b30!important; }
+
+body.rayadh-redesign .rayadh-footer-background .site-footer::before,
+body.rayadh-redesign .rayadh-footer-background .site-footer::after { display:block; }
+
+.rayadh-footer-background { padding-bottom:0; }
+
+/* Rayadah Cloud's visual language stays within the page content. */
+body.rayadh-redesign .rayadah-model {
+  background:radial-gradient(ellipse at 86% 32%,rgba(20,100,157,.16),transparent 42%);
+}
+body.rayadh-redesign .model-showcase-visual {
+  border-color:rgba(85,211,255,.25);
+  box-shadow:0 24px 65px rgba(2,12,27,.2),inset 0 1px 0 rgba(184,232,255,.08);
+}
+body.rayadh-redesign .model-choices button[aria-current="true"] strong { color:#e9f9ff; }
+body.rayadh-redesign .cap-motion-card {
+  background:radial-gradient(ellipse at 100% 100%,rgba(24,108,166,.18),transparent 58%),linear-gradient(155deg,#101f32,#0c1a2b);
+  border-color:rgba(85,211,255,.22);
+  border-top-color:#55d3ff;
+  box-shadow:inset 0 1px 0 rgba(207,242,255,.06);
+}
+body.rayadh-redesign .rayadah-calculator {
+  border-radius:20px;
+  border-color:rgba(103,202,255,.26);
+  box-shadow:0 24px 70px rgba(2,12,28,.16);
+}
+body.rayadh-redesign .rayadah-estimate-card {
+  background:linear-gradient(145deg,rgba(28,64,89,.86),rgba(12,31,52,.94));
+  border-color:rgba(113,207,248,.25);
+}
+body.rayadh-redesign .rayadah-faq {
+  border-color:rgba(162,216,244,.22);
+}
+
+
+/* Digital landscape behind the cloud capabilities section. */
+body.rayadh-redesign #capabilities.rayadah-capabilities {
+  background-image:linear-gradient(to bottom,rgba(12,22,40,.65),rgba(7,20,36,.22) 35%,rgba(12,24,42,.18) 70%,#151a2c 100%),url('assets/rayadhcloud-services-landscape.png')!important;
+  background-position:center,center center!important;
+  background-size:100% 100%,cover!important;
+  background-repeat:no-repeat!important;
+  background-attachment:scroll,fixed!important;
+}
+@media(max-width:850px) {
+  body.rayadh-redesign #capabilities.rayadah-capabilities { background-attachment:scroll,scroll!important; }
+}
+
+/* Service illustrations appear inside the cards without affecting scroll motion. */
+body.rayadh-redesign .cap-motion-card::before {
+  content:"";
+  position:absolute;
+  inset:30% 8% 22%;
+  background:var(--service-art) center / contain no-repeat;
+  opacity:0;
+  transform:translateY(12px) scale(.96);
+  transition:opacity .35s ease,transform .35s ease;
+  pointer-events:none;
+  z-index:0;
+  mask-image:linear-gradient(transparent,#000 22%,#000 72%,transparent);
+}
+body.rayadh-redesign .cap-motion-card:nth-child(1) { --service-art:url('assets/card-rayadah-cloud.png'); }
+body.rayadh-redesign .cap-motion-card:nth-child(2) { --service-art:url('assets/rayadhcloud-resilience-3d.png'); }
+body.rayadh-redesign .cap-motion-card:nth-child(3) { --service-art:url('assets/card-security.png'); }
+body.rayadh-redesign .cap-motion-card:nth-child(4) { --service-art:url('assets/rayadhcloud-operations-3d.png'); }
+body.rayadh-redesign .cap-motion-card:nth-child(5) { --service-art:url('assets/operating-model-platform.png'); }
+body.rayadh-redesign .cap-motion-card:nth-child(6) { --service-art:url('assets/banner-storage-clean.png'); }
+body.rayadh-redesign .cap-motion-card > * { position:relative; z-index:1; }
+body.rayadh-redesign .cap-motion-card:hover::before,
+body.rayadh-redesign .cap-motion-card:focus-visible::before { opacity:.72; transform:translateY(0) scale(1); }
+body.rayadh-redesign .cap-motion-card:focus-visible { outline:2px solid #55d3ff; outline-offset:4px; }
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign .cap-motion-card::before { transition:none; } }
+body.rayadh-redesign .cap-motion-card::before {
+  inset:0;
+  background-image:linear-gradient(180deg,rgba(5,15,28,.5),rgba(5,15,28,.2) 42%,rgba(5,15,28,.88)),var(--service-art);
+  background-size:cover;
+  background-position:center;
+  mask-image:none;
+  -webkit-mask-image:none;
+}
+body.rayadh-redesign .cap-motion-card:hover::before,
+body.rayadh-redesign .cap-motion-card:focus-visible::before { opacity:1; }
+
+/* Editorial section language inspired by the reference. */
+body.rayadh-redesign main .rayadah-section-intro,
+body.rayadh-redesign main .journey-orbit-heading { position:relative; }
+body.rayadh-redesign main .rayadah-section-intro h2,
+body.rayadh-redesign main .journey-orbit-heading h2 {
+  letter-spacing:-.045em;
+  line-height:1.02;
+}
+body.rayadh-redesign #story .rayadah-section-intro {
+  border-bottom:1px solid rgba(130,201,239,.23);
+  padding-bottom:48px;
+}
+body.rayadh-redesign #story .model-showcase { margin-top:clamp(50px,6vw,100px); }
+body.rayadh-redesign #story .model-showcase-visual {
+  border-radius:4px;
+  border-color:rgba(119,207,247,.24);
+  box-shadow:0 28px 80px rgba(0,10,25,.2);
+}
+body.rayadh-redesign #calculator .rayadah-calculator { border-radius:4px; }
+body.rayadh-redesign #calculator .rayadah-section-intro { border-bottom:1px solid rgba(130,201,239,.2); padding-bottom:38px; }
+body.rayadh-redesign #faqs .rayadah-faq-question { transition:color .25s ease; }
+body.rayadh-redesign #faqs .rayadah-faq-question:hover,
+body.rayadh-redesign #faqs .rayadah-faq-question:focus-visible { color:#69d7ff; }
+body.rayadh-redesign .rayadh-editorial-enter { animation:rayadh-editorial-enter .75s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes rayadh-editorial-enter { from { opacity:.25; transform:translateY(24px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:850px) {
+  body.rayadh-redesign #story .rayadah-section-intro { padding-right:0; padding-bottom:30px; }
+  body.rayadh-redesign #calculator .rayadah-section-intro { padding-bottom:28px; }
+}
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign .rayadh-editorial-enter { animation:none; } }
+
+/* Add a subtle cyan cast to the banner while preserving its bottom blend. */
+body.rayadh-redesign .rayadah-hero::before {
+  background:linear-gradient(to bottom,transparent 65%,#151a2c 100%),radial-gradient(ellipse at 70% 72%,rgba(30,180,225,.22),transparent 58%),url('assets/rayadhcloud-banner-gradient.png') center top / 100% 100% no-repeat!important;
+}
+body.rayadh-redesign #story .rayadah-section-intro { border-bottom:0; }
+
+/* Asymmetric, image-led operating-model cards. */
+.rayadh-approach-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:clamp(55px,6vw,100px); }
+.rayadh-approach-card { position:relative; min-height:420px; overflow:hidden; isolation:isolate; background:#091c30; border:1px solid rgba(100,199,242,.2); }
+.rayadh-approach-card--lead { grid-column:span 4; min-height:470px; background:radial-gradient(ellipse at 78% 45%,#145787,#071726 68%); }
+.rayadh-approach-card--resilience,.rayadh-approach-card--operations { grid-column:span 2; background:linear-gradient(145deg,#103452,#081727); }
+.rayadh-approach-label { position:absolute; z-index:2; top:30px; left:32px; right:24px; color:#8cd8f6; font:500 12px/1.4 monospace; letter-spacing:.1em; }
+.rayadh-approach-copy { position:absolute; z-index:2; left:32px; bottom:32px; max-width:390px; }
+.rayadh-approach-copy h3 { margin:0 0 12px; color:#f3faff; font-size:clamp(30px,3vw,52px); line-height:1.05; font-weight:400; letter-spacing:-.04em; }
+.rayadh-approach-copy p { margin:0; color:#c2d2e1; font-size:15px; line-height:1.6; }
+.rayadh-approach-card img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:.7; transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .5s ease; }
+.rayadh-approach-card--lead img { left:43%; width:57%; object-fit:contain; opacity:.9; }
+.rayadh-approach-card:not(.rayadh-approach-card--lead)::after { content:""; position:absolute; inset:0; z-index:1; background:linear-gradient(180deg,rgba(4,16,29,.5),transparent 35%,rgba(4,16,29,.94)); pointer-events:none; }
+@media(hover:hover) { .rayadh-approach-card:hover img { transform:scale(1.045); opacity:1; } }
+@media(max-width:850px) { .rayadh-approach-card--lead { min-height:420px; } .rayadh-approach-card--resilience,.rayadh-approach-card--operations { min-height:360px; } }
+@media(max-width:600px) { .rayadh-approach-grid { grid-template-columns:1fr; gap:12px; } .rayadh-approach-card--lead,.rayadh-approach-card--resilience,.rayadh-approach-card--operations { grid-column:auto; min-height:390px; } .rayadh-approach-card--lead img { left:20%; width:80%; opacity:.6; } .rayadh-approach-label { top:24px; left:24px; } .rayadh-approach-copy { left:24px; right:24px; bottom:24px; } }
+@media(prefers-reduced-motion:reduce) { .rayadh-approach-card img { transition:none; } }
+
+/* Staggered editorial mosaic, with an image reveal on scroll. */
+@media(min-width:851px) {
+  .rayadh-approach-grid { grid-template-columns:repeat(6,minmax(0,1fr)); gap:14px; align-items:stretch; }
+  .rayadh-approach-card--lead { grid-column:span 4; min-height:540px; }
+  .rayadh-approach-card--resilience { grid-column:span 2; min-height:540px; }
+  .rayadh-approach-card--operations { grid-column:2 / span 5; min-height:450px; }
+  .rayadh-approach-card--lead .rayadh-approach-copy { max-width:44%; }
+  .rayadh-approach-card--operations img { object-position:center 45%; }
+}
+.rayadh-approach-card--lead { background:radial-gradient(ellipse at 75% 50%,#147db4,#082139 65%); }
+.rayadh-approach-card--resilience { background:#0a253b; }
+.rayadh-approach-card--operations { background:#073554; }
+.rayadh-approach-label { color:#b0e9ff; }
+.rayadh-approach-card img { transition:transform 1s cubic-bezier(.22,1,.36,1),opacity .6s ease; }
+.rayadh-approach-card.rayadh-approach-reveal { animation:rayadh-approach-arrive .9s cubic-bezier(.22,1,.36,1) both; }
+.rayadh-approach-card.rayadh-approach-reveal img { animation:rayadh-approach-image 1.25s cubic-bezier(.22,1,.36,1) both; }
+@keyframes rayadh-approach-arrive { from { opacity:.35; clip-path:inset(8% 0 0); transform:translateY(32px); } to { opacity:1; clip-path:inset(0); transform:translateY(0); } }
+@keyframes rayadh-approach-image { from { transform:scale(1.09); } to { transform:scale(1); } }
+@media(max-width:850px) { .rayadh-approach-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .rayadh-approach-card--lead { grid-column:span 2; } .rayadh-approach-card--resilience,.rayadh-approach-card--operations { grid-column:span 1; } }
+@media(max-width:600px) { .rayadh-approach-grid { grid-template-columns:1fr; } .rayadh-approach-card--lead,.rayadh-approach-card--resilience,.rayadh-approach-card--operations { grid-column:auto; } }
+@media(prefers-reduced-motion:reduce) { .rayadh-approach-card.rayadh-approach-reveal,.rayadh-approach-card.rayadh-approach-reveal img { animation:none; } }
+
+/* Richer blue surfaces for the operating-model mosaic. */
+.rayadh-approach-card--lead { background:radial-gradient(ellipse at 75% 48%,#35b9e8 0%,#087ac1 40%,#07366a 100%); }
+.rayadh-approach-card--resilience { background:radial-gradient(ellipse at 70% 35%,#2aa8de 0%,#075c9e 45%,#071c36 100%); }
+.rayadh-approach-card--operations { background:radial-gradient(ellipse at 72% 42%,#32b9e5 0%,#0877bc 44%,#082b50 100%); }
+.rayadh-approach-card:not(.rayadh-approach-card--lead)::after { background:linear-gradient(180deg,rgba(3,37,66,.15),rgba(5,49,83,.12) 40%,rgba(3,22,42,.82)); }
+.rayadh-approach-card--lead img { mix-blend-mode:screen; }
+/* Show the blue color field above the image, as in the reference cards. */
+.rayadh-approach-card::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:linear-gradient(135deg,rgba(6,154,218,.7),rgba(8,102,184,.38) 48%,rgba(3,26,54,.72))!important;
+}
+.rayadh-approach-card--lead::after { background:linear-gradient(120deg,rgba(8,154,215,.94) 0%,rgba(6,125,200,.75) 46%,rgba(4,42,81,.24) 100%)!important; }
+.rayadh-approach-card--resilience::after { background:linear-gradient(160deg,rgba(13,166,223,.68),rgba(5,96,171,.34) 50%,rgba(4,28,58,.86))!important; }
+.rayadh-approach-card--operations::after { background:linear-gradient(115deg,rgba(6,144,206,.72),rgba(4,88,157,.34) 52%,rgba(3,29,57,.86))!important; }
+
+/* Additional mosaic panels with slow, subtle image movement. */
+.rayadh-approach-card--protection { background:radial-gradient(ellipse at 65% 35%,#219fd1,#07558c 50%,#071a30); }
+.rayadh-approach-card--delivery { background:radial-gradient(ellipse at 65% 40%,#26aed9,#075487 50%,#071a30); }
+.rayadh-approach-card--protection::after,.rayadh-approach-card--delivery::after { background:linear-gradient(145deg,rgba(13,152,211,.58),rgba(7,83,151,.3) 50%,rgba(3,24,48,.88))!important; }
+@media(min-width:851px) {
+  .rayadh-approach-card--protection { grid-column:span 3; min-height:420px; }
+  .rayadh-approach-card--delivery { grid-column:span 3; min-height:420px; }
+}
+@media(max-width:850px) { .rayadh-approach-card--protection,.rayadh-approach-card--delivery { grid-column:span 1; min-height:360px; } }
+@media(max-width:600px) { .rayadh-approach-card--protection,.rayadh-approach-card--delivery { grid-column:auto; min-height:390px; } }
+@media(prefers-reduced-motion:no-preference) {
+  .rayadh-approach-card--protection img,.rayadh-approach-card--delivery img { animation:rayadh-approach-drift 8s ease-in-out infinite alternate; }
+  .rayadh-approach-card--delivery img { animation-delay:-4s; }
+  @keyframes rayadh-approach-drift { from { transform:scale(1.02) translateY(0); } to { transform:scale(1.09) translateY(-1.5%); } }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .rayadh-approach-card--protection.rayadh-approach-reveal img,
+  .rayadh-approach-card--delivery.rayadh-approach-reveal img { animation:rayadh-approach-image 1.25s cubic-bezier(.22,1,.36,1) both,rayadh-approach-drift 8s ease-in-out 1.25s infinite alternate; }
+}
+/* Dark contrast panels within the blue mosaic. */
+.rayadh-approach-card--resilience,.rayadh-approach-card--delivery { background:radial-gradient(ellipse at 75% 35%,#103b58 0%,#081927 46%,#050d18 100%); }
+.rayadh-approach-card--resilience::after,.rayadh-approach-card--delivery::after { background:linear-gradient(155deg,rgba(4,13,23,.38),rgba(6,30,48,.16) 45%,rgba(3,11,20,.91))!important; }
+/* Continuous image movement across the operating-model cards. */
+@media(prefers-reduced-motion:no-preference) {
+  .rayadh-approach-card img,
+  .rayadh-approach-card.rayadh-approach-reveal img,
+  .rayadh-approach-card--protection.rayadh-approach-reveal img,
+  .rayadh-approach-card--delivery.rayadh-approach-reveal img {
+    animation:rayadh-approach-drift 9s ease-in-out infinite alternate;
+  }
+  .rayadh-approach-card:nth-child(2) img { animation-delay:-2s; }
+  .rayadh-approach-card:nth-child(3) img { animation-delay:-4s; }
+  .rayadh-approach-card:nth-child(4) img { animation-delay:-6s; }
+  .rayadh-approach-card:nth-child(5) img { animation-delay:-8s; }
+}
+@media(prefers-reduced-motion:reduce) { .rayadh-approach-card img { animation:none!important; } }
+/* Align the mosaic to a shared column and row grid. */
+@media(min-width:851px) {
+  .rayadh-approach-grid { grid-template-columns:repeat(6,minmax(0,1fr)); grid-template-rows:repeat(2,minmax(420px,1fr)); gap:16px; }
+  .rayadh-approach-card--lead { grid-column:1 / span 4; grid-row:1; min-height:0; }
+  .rayadh-approach-card--resilience { grid-column:5 / span 2; grid-row:1; min-height:0; }
+  .rayadh-approach-card--operations { grid-column:1 / span 2; grid-row:2; min-height:0; }
+  .rayadh-approach-card--protection { grid-column:3 / span 2; grid-row:2; min-height:0; }
+  .rayadh-approach-card--delivery { grid-column:5 / span 2; grid-row:2; min-height:0; }
+}
+/* Individual card motion inspired by the reference's varied visual treatments. */
+@media (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign .rayadh-approach-card--lead img,
+  body.rayadh-redesign .rayadh-approach-card--lead.rayadh-approach-reveal img { animation:rayadh-card-float 7s ease-in-out infinite; }
+  body.rayadh-redesign .rayadh-approach-card--resilience img,
+  body.rayadh-redesign .rayadh-approach-card--resilience.rayadh-approach-reveal img { animation:rayadh-card-pan 11s ease-in-out infinite alternate; }
+  body.rayadh-redesign .rayadh-approach-card--operations img,
+  body.rayadh-redesign .rayadh-approach-card--operations.rayadh-approach-reveal img { animation:rayadh-card-breathe 8s ease-in-out infinite alternate; }
+  body.rayadh-redesign .rayadh-approach-card--protection img,
+  body.rayadh-redesign .rayadh-approach-card--protection.rayadh-approach-reveal img { animation:rayadh-card-float 8s ease-in-out -2s infinite; }
+  body.rayadh-redesign .rayadh-approach-card--delivery img,
+  body.rayadh-redesign .rayadh-approach-card--delivery.rayadh-approach-reveal img { animation:rayadh-card-pan 10s ease-in-out -3s infinite alternate; }
+  @keyframes rayadh-card-float { 0%,100% { transform:scale(1.04) translateY(0); } 50% { transform:scale(1.04) translateY(-2%); } }
+  @keyframes rayadh-card-pan { from { transform:scale(1.08) translateX(-1.5%); } to { transform:scale(1.12) translateX(1.5%); } }
+  @keyframes rayadh-card-breathe { from { transform:scale(1.03); } to { transform:scale(1.1); } }
+}
+/* Six-panel mosaic matching the supplied layout. */
+.rayadh-approach-card--visual { background:radial-gradient(ellipse at 68% 65%,#116da4,#071927 75%); }
+.rayadh-approach-card--visual::after { background:linear-gradient(145deg,rgba(7,26,42,.44),rgba(5,70,108,.26),rgba(3,14,26,.65))!important; }
+@media(min-width:851px) {
+  .rayadh-approach-grid { grid-template-columns:repeat(3,minmax(0,1fr)); grid-template-rows:repeat(3,minmax(230px,1fr)); gap:8px; }
+  .rayadh-approach-card--lead { grid-column:1 / 3; grid-row:1; }
+  .rayadh-approach-card--resilience { grid-column:3; grid-row:1 / 3; }
+  .rayadh-approach-card--protection { grid-column:1; grid-row:2; }
+  .rayadh-approach-card--delivery { grid-column:2; grid-row:2; }
+  .rayadh-approach-card--visual { grid-column:1; grid-row:3; min-height:0; }
+  .rayadh-approach-card--operations { grid-column:2 / 4; grid-row:3; }
+  .rayadh-approach-card--lead,.rayadh-approach-card--resilience,.rayadh-approach-card--protection,.rayadh-approach-card--delivery,.rayadh-approach-card--operations { min-height:0; }
+  .rayadh-approach-card--lead .rayadh-approach-copy { max-width:50%; }
+  .rayadh-approach-copy h3 { font-size:clamp(23px,2vw,36px); }
+}
+@media(max-width:850px) { .rayadh-approach-card--visual { grid-column:span 1; min-height:360px; } }
+@media(max-width:600px) { .rayadh-approach-card--visual { grid-column:auto; min-height:300px; } }
+@media(prefers-reduced-motion:no-preference) { body.rayadh-redesign .rayadh-approach-card--visual img,body.rayadh-redesign .rayadh-approach-card--visual.rayadh-approach-reveal img { animation:rayadh-card-breathe 9s ease-in-out infinite alternate; } }
+@media(min-width:851px) { .rayadh-approach-grid { grid-template-rows:repeat(3,minmax(300px,1fr)); } }
+@media(min-width:601px) and (max-width:850px) { .rayadh-approach-card--lead { min-height:500px; } .rayadh-approach-card:not(.rayadh-approach-card--lead) { min-height:440px; } }
+@media(max-width:600px) { .rayadh-approach-card { min-height:440px!important; } }
+.rayadh-approach-card--lead::after { background:linear-gradient(125deg,rgba(20,190,235,.95),rgba(6,145,210,.8) 46%,rgba(4,70,128,.45))!important; }
+.rayadh-approach-card--resilience::after { background:linear-gradient(155deg,rgba(12,160,218,.68),rgba(5,133,199,.58) 48%,rgba(3,35,71,.8))!important; }
+.rayadh-approach-card--operations::after { background:linear-gradient(115deg,rgba(10,177,223,.8),rgba(6,139,205,.6) 55%,rgba(4,42,79,.78))!important; }
+/* Dark backgrounds for the three small mosaic cards. */
+.rayadh-approach-card--protection,.rayadh-approach-card--delivery,.rayadh-approach-card--visual { background:#050b13; }
+.rayadh-approach-card--protection::after,.rayadh-approach-card--delivery::after,.rayadh-approach-card--visual::after { background:linear-gradient(145deg,rgba(2,8,15,.78),rgba(4,19,31,.5) 50%,rgba(2,7,14,.88))!important; }
+/* Keep each 3D subject visible against the card's color treatment. */
+.rayadh-approach-card img { opacity:.94; }
+.rayadh-approach-card--protection::after,.rayadh-approach-card--delivery::after,.rayadh-approach-card--visual::after { background:linear-gradient(180deg,rgba(2,8,15,.28),rgba(4,19,31,.14) 48%,rgba(2,7,14,.8))!important; }
+.rayadh-approach-card--lead::after { background:linear-gradient(120deg,rgba(5,131,198,.76),rgba(5,133,196,.38) 52%,rgba(4,42,81,.18))!important; }
+.rayadh-approach-card--resilience::after,.rayadh-approach-card--operations::after { background:linear-gradient(150deg,rgba(8,151,207,.42),rgba(4,80,140,.2) 48%,rgba(3,24,49,.78))!important; }
+/* Keep artwork above the gradient and labels above the artwork. */
+.rayadh-approach-card::after { z-index:0; }
+.rayadh-approach-card img { z-index:1; opacity:1; mix-blend-mode:screen; }
+.rayadh-approach-label,.rayadh-approach-copy { z-index:2; }
+/* Contain each illustration and soften its rectangular background into the card. */
+.rayadh-approach-card img {
+  inset:10% 8% 8%;
+  width:84%;
+  height:82%;
+  object-fit:contain;
+  object-position:center;
+  mix-blend-mode:screen;
+  -webkit-mask-image:radial-gradient(ellipse 65% 65% at center,#000 35%,transparent 78%);
+  mask-image:radial-gradient(ellipse 65% 65% at center,#000 35%,transparent 78%);
+}
+.rayadh-approach-card--lead img { inset:4% 0 4% 38%; width:62%; height:92%; }
+.rayadh-approach-label,.rayadh-approach-copy { text-shadow:0 2px 16px rgba(0,8,20,.85); }
+
+/* Large-format operating-model presentation inspired by the reference. */
+.rayadh-service-stage { position:relative; overflow:hidden; isolation:isolate; margin-top:clamp(60px,7vw,120px); background:#030b15; min-height:740px; }
+.rayadh-service-art { position:absolute; inset:-30%; z-index:-1; overflow:hidden; transform:rotate(-31deg); pointer-events:none; }
+.rayadh-service-art span { position:absolute; top:-30%; width:19%; height:160%; background:linear-gradient(90deg,#03375c 0%,#087ebb 25%,#43c9f0 53%,#0875ad 78%,#03182b 100%); box-shadow:0 0 45px rgba(27,168,225,.28); }
+.rayadh-service-art span:nth-child(1) { left:5%; }
+.rayadh-service-art span:nth-child(2) { left:37%; }
+.rayadh-service-art span:nth-child(3) { left:69%; }
+.rayadh-service-stage::before { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(3,10,19,.16),rgba(3,10,19,.3) 65%,rgba(3,10,19,.62)); z-index:-1; pointer-events:none; }
+.rayadh-service-inner { width:100%; margin:auto; padding:90px clamp(24px,4vw,70px) 65px; text-align:center; }
+.rayadh-service-kicker,.rayadh-service-note { font:500 12px/1.5 monospace; letter-spacing:.1em; color:#d3efff; }
+.rayadh-service-kicker { margin-bottom:45px; }
+.rayadh-service-row { display:flex; justify-content:center; align-items:center; gap:24px; min-height:175px; border-bottom:1px solid rgba(218,240,255,.28); }
+.rayadh-service-row h3 { margin:0; color:#f6fbff; font-size:clamp(44px,6vw,100px); font-weight:400; letter-spacing:-.06em; line-height:1; }
+.rayadh-service-number { color:rgba(226,244,255,.65); font:400 12px/1 monospace; }
+.rayadh-service-note { margin:58px 0 0; }
+@media(prefers-reduced-motion:no-preference) { .rayadh-service-art { animation:rayadh-service-shift 18s ease-in-out infinite alternate; } @keyframes rayadh-service-shift { from { transform:rotate(-31deg) translateX(-3%); } to { transform:rotate(-31deg) translateX(3%); } } }
+@media(max-width:850px) { .rayadh-service-stage { min-height:0; } .rayadh-service-inner { padding:60px 24px; } .rayadh-service-row { min-height:130px; gap:14px; } .rayadh-service-row h3 { font-size:clamp(36px,7vw,64px); } }
+@media(max-width:500px) { .rayadh-service-row { min-height:105px; } .rayadh-service-row h3 { font-size:clamp(29px,7vw,42px); } .rayadh-service-kicker { margin-bottom:28px; } }
+.rayadh-service-stage { border-radius:24px; }
+/* Floating service imagery for hover and keyboard focus. */
+.rayadh-service-row { position:relative; }
+.rayadh-service-row::after { content:""; position:absolute; z-index:3; left:50%; bottom:65%; width:clamp(170px,19vw,280px); aspect-ratio:1.2; background:var(--rayadh-service-image) center / cover no-repeat; border:1px solid rgba(149,224,255,.35); border-radius:14px; box-shadow:0 18px 45px rgba(0,10,24,.4); opacity:0; visibility:hidden; transform:translate(-50%,16px) scale(.94); transition:opacity .3s ease,transform .35s ease,visibility .3s; pointer-events:none; }
+.rayadh-service-row:nth-of-type(2) { --rayadh-service-image:url('assets/card-rayadah-cloud.png'); }
+.rayadh-service-row:nth-of-type(3) { --rayadh-service-image:url('assets/rayadhcloud-resilience-3d.png'); }
+.rayadh-service-row:nth-of-type(4) { --rayadh-service-image:url('assets/rayadhcloud-operations-3d.png'); }
+.rayadh-service-row:is(:hover,:focus-visible)::after { opacity:1; visibility:visible; transform:translate(-50%,0) scale(1); }
+.rayadh-service-row:focus-visible { outline:2px solid #a2e8ff; outline-offset:4px; }
+@media(prefers-reduced-motion:reduce) { .rayadh-service-row::after { transition:none; } }
+.rayadh-service-row::after { background-color:#000; background-size:contain; }
+.rayadh-service-row::after { top:50%; bottom:auto; transform:translate(-50%,-40%) scale(.94); }
+.rayadh-service-row:is(:hover,:focus-visible)::after { transform:translate(-50%,-50%) scale(1); }
+
+.rayadh-service-row:nth-of-type(2) { --rayadh-service-image:url('assets/rayadh-foundation-hd.png'); }
+.rayadh-service-row:nth-of-type(3) { --rayadh-service-image:url('assets/rayadh-resilience-hd.png'); }
+.rayadh-service-row:nth-of-type(4) { --rayadh-service-image:url('assets/rayadh-operations-hd.png'); }
+
+/* Services presented as a horizontal image-led gallery. */
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #capabilities.rayadah-capabilities { display:grid; grid-template-columns:minmax(240px,30%) minmax(0,1fr); column-gap:clamp(30px,4vw,80px); align-items:start; }
+  body.rayadh-redesign #capabilities > .rayadah-section-intro { position:sticky; top:20vh; max-width:none; padding:0; }
+  body.rayadh-redesign #capabilities .rayadah-section-intro .mini-cta { position:static; transform:none; margin-top:28px; }
+  body.rayadh-redesign #capabilities .capability-motion-stage { min-width:0; height:420vh; margin:0; }
+  body.rayadh-redesign #capabilities .capability-motion-pin { top:10vh; height:80vh; padding:0; align-items:center; }
+  body.rayadh-redesign #capabilities .capability-motion-grid { grid-auto-columns:min(58vw,780px); gap:18px; }
+}
+body.rayadh-redesign #capabilities .cap-motion-card { display:flex; min-height:0; height:min(65vh,650px); padding:0; border:0; border-radius:0; overflow:hidden; background:#061322; isolation:isolate; }
+body.rayadh-redesign #capabilities .cap-motion-card::before { inset:0; opacity:1; transform:none; mask-image:none; -webkit-mask-image:none; background-image:linear-gradient(180deg,rgba(2,10,19,.12),rgba(3,12,24,.12) 50%,rgba(2,11,22,.88)),var(--service-art); background-size:cover; background-position:center; }
+body.rayadh-redesign #capabilities .cap-motion-card .cap-gradient-icon { display:none; }
+body.rayadh-redesign #capabilities .cap-motion-card h3 { margin:auto 0 0; padding:28px 32px 0; font-size:clamp(30px,3vw,48px); }
+body.rayadh-redesign #capabilities .cap-motion-card p { margin:12px 0 0; padding:0 32px; max-width:540px; color:#d3e0ec; }
+body.rayadh-redesign #capabilities .cap-motion-card > span:last-child { padding:18px 32px 28px; }
+body.rayadh-redesign #capabilities .rayadah-section-intro h2 { font-size:clamp(42px,4vw,68px); line-height:1.04; }
+@media(max-width:850px), (prefers-reduced-motion:reduce) {
+  body.rayadh-redesign #capabilities .capability-motion-grid { display:grid; grid-auto-flow:column; grid-auto-columns:min(82vw,520px); overflow-x:auto; gap:16px; padding-bottom:24px; }
+  body.rayadh-redesign #capabilities .cap-motion-card { height:440px; }
+}
+/* Keep the gallery pinned while scroll advances its images horizontally. */
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #capabilities .capability-motion-grid { transition:none; }
+  body.rayadh-redesign #capabilities .cap-motion-card { opacity:1; transform:none; }
+  body.rayadh-redesign #capabilities .cap-motion-card::before { transition:filter .5s ease,transform .7s ease; }
+  body.rayadh-redesign #capabilities .cap-motion-card:is(:hover,:focus-visible)::before { transform:scale(1.035); filter:brightness(1.08); }
+}
+body.rayadh-redesign #capabilities.rayadah-capabilities { background-image:none!important; background-color:#151a2c!important; }
+/* Place the service introduction above the horizontal gallery. */
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #capabilities.rayadah-capabilities { display:block; }
+  body.rayadh-redesign #capabilities > .rayadah-section-intro { position:relative; top:auto; width:100%; max-width:none; padding-right:280px; }
+  body.rayadh-redesign #capabilities .rayadah-section-intro .mini-cta { position:absolute; right:0; top:50%; transform:translateY(-50%); margin:0; }
+  body.rayadh-redesign #capabilities .capability-motion-stage { margin-top:55px; }
+}
+@media(min-width:851px) and (max-width:1100px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #capabilities > .rayadah-section-intro { padding-right:0; }
+  body.rayadh-redesign #capabilities .rayadah-section-intro .mini-cta { position:static; transform:none; margin-top:24px; }
+}
+/* Layered gallery hover: a still image inset over the background. */
+body.rayadh-redesign #capabilities .cap-motion-card::after {
+  content:"";
+  position:absolute;
+  z-index:1;
+  inset:14% 13% 27%;
+  background:var(--service-art) center / cover no-repeat;
+  border:1px solid rgba(198,232,248,.4);
+  box-shadow:0 15px 50px rgba(0,5,14,.45);
+  opacity:0;
+  transform:scale(.96);
+  transition:opacity .35s ease,transform .5s ease;
+  pointer-events:none;
+}
+body.rayadh-redesign #capabilities .cap-motion-card:is(:hover,:focus-visible)::after { opacity:1; transform:scale(1); }
+body.rayadh-redesign #capabilities .cap-motion-card > * { z-index:2; }
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign #capabilities .cap-motion-card::after { transition:none; } }
+/* Blur the full-card backdrop while keeping the inset clear. */
+body.rayadh-redesign #capabilities .cap-motion-card:is(:hover,:focus-visible)::before { filter:blur(9px) brightness(.65); transform:scale(1.06); }
+body.rayadh-redesign #capabilities .cap-motion-card::after { inset:15% 10% 27%; border:0; box-shadow:0 16px 48px rgba(0,0,0,.35); }
+/* Stock photography for the first cloud services card. */
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(1) { --service-art:url('https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&dpr=1&h=750&w=1260'); }
+/* Stock photography with a consistent Rayadah blue treatment. */
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(1),body.rayadh-redesign #capabilities .cap-motion-card:nth-child(4) { --service-art:url('https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&cs=tinysrgb&w=1600'); }
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(2),body.rayadh-redesign #capabilities .cap-motion-card:nth-child(5) { --service-art:url('https://images.pexels.com/photos/3184357/pexels-photo-3184357.jpeg?auto=compress&cs=tinysrgb&w=1600'); }
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(3),body.rayadh-redesign #capabilities .cap-motion-card:nth-child(6) { --service-art:url('https://images.pexels.com/photos/7709259/pexels-photo-7709259.jpeg?auto=compress&cs=tinysrgb&w=1600'); }
+body.rayadh-redesign #capabilities .cap-motion-card::before,body.rayadh-redesign #capabilities .cap-motion-card::after { filter:grayscale(1) sepia(1) hue-rotate(165deg) saturate(2); }
+body.rayadh-redesign #capabilities .cap-motion-card:is(:hover,:focus-visible)::before { filter:grayscale(1) sepia(1) hue-rotate(165deg) saturate(2) blur(9px) brightness(.65); }
+/* Preserve natural photo colors, with a subtle dark fade for the captions. */
+body.rayadh-redesign #capabilities .cap-motion-card::before { filter:none; background-image:linear-gradient(180deg,transparent 45%,rgba(3,12,24,.8) 100%),var(--service-art); }
+body.rayadh-redesign #capabilities .cap-motion-card::after { filter:none; }
+body.rayadh-redesign #capabilities .cap-motion-card:is(:hover,:focus-visible)::before { filter:blur(9px) brightness(.72); }
+body.rayadh-redesign #capabilities .cap-motion-card::before { background-image:linear-gradient(180deg,rgba(6,36,55,.12) 0%,rgba(4,21,35,.14) 45%,rgba(3,12,24,.8) 100%),var(--service-art); }
+body.rayadh-redesign #capabilities .cap-motion-card::after { background-image:linear-gradient(rgba(10,47,68,.1),rgba(4,18,29,.12)),var(--service-art); }
+body.rayadh-redesign #capabilities .cap-motion-card h3 { font-size:clamp(25px,2.2vw,36px); }
+/* Keep service details beneath the image area. */
+body.rayadh-redesign #capabilities .cap-motion-card { background:transparent; height:min(72vh,720px); justify-content:flex-end; }
+body.rayadh-redesign #capabilities .cap-motion-card::before { inset:0 0 150px; background-image:linear-gradient(180deg,rgba(6,36,55,.12),rgba(4,21,35,.14)),var(--service-art); }
+body.rayadh-redesign #capabilities .cap-motion-card::after { inset:10% 10% calc(150px + 10%); }
+body.rayadh-redesign #capabilities .cap-motion-card h3 { margin:0; padding:18px 0 0; }
+body.rayadh-redesign #capabilities .cap-motion-card p { margin:8px 0 0; padding:0; }
+body.rayadh-redesign #capabilities .cap-motion-card > span:last-child { padding:12px 0 0; }
+@media(max-width:850px), (prefers-reduced-motion:reduce) { body.rayadh-redesign #capabilities .cap-motion-card { height:520px; } }
+body.rayadh-redesign #capabilities .cap-motion-card::before { border-radius:20px; }
+body.rayadh-redesign #capabilities .cap-motion-card::after { border-radius:12px; }
+
+/* Calculator: separate configuration from the live estimate. */
+body.rayadh-redesign #calculator .rayadah-section-intro { border-bottom:0; padding-bottom:0; }
+body.rayadh-redesign #calculator .rayadah-calculator {
+  max-width:none;
+  gap:16px;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent!important;
+  box-shadow:none;
+  align-items:stretch;
+}
+body.rayadh-redesign #calculator .rayadah-calculator-form {
+  padding:clamp(28px,3vw,48px);
+  border:1px solid rgba(132,202,236,.2);
+  border-radius:24px;
+  background:linear-gradient(145deg,#13263a,#0d1c2e);
+  align-content:start;
+  gap:24px;
+}
+body.rayadh-redesign #calculator .rayadah-calculator-meta { min-height:0; padding-bottom:22px; border-color:rgba(183,216,234,.17); }
+body.rayadh-redesign #calculator .rayadah-calculator-form label { color:#c2d0dc; font-weight:600; }
+body.rayadh-redesign #calculator .rayadah-calculator-form select { min-height:58px; border-radius:12px; background-color:rgba(7,19,33,.65); border-color:rgba(176,211,231,.2); font-size:14px; }
+body.rayadh-redesign #calculator .rayadah-estimate-card {
+  min-height:0;
+  height:100%;
+  padding:clamp(28px,3vw,48px);
+  border-radius:24px;
+  border:1px solid rgba(100,207,249,.3);
+  background:radial-gradient(ellipse at 100% 100%,rgba(43,168,219,.25),transparent 60%),linear-gradient(145deg,#12324b,#0b2035 72%);
+}
+body.rayadh-redesign #calculator .rayadah-estimate-card > strong { margin-top:clamp(36px,5vw,76px); font-size:clamp(52px,5vw,78px); line-height:1; }
+body.rayadh-redesign #calculator .rayadah-estimate-card > p { color:#bfd0dc; }
+body.rayadh-redesign #calculator .rayadah-calculator-note { grid-column:1 / -1; margin:8px 0 0; max-width:850px; color:#aebdca; }
+@media(max-width:1000px) { body.rayadh-redesign #calculator .rayadah-calculator { grid-template-columns:1fr; } }
+@media(max-width:560px) { body.rayadh-redesign #calculator .rayadah-calculator-form { grid-template-columns:1fr; } body.rayadh-redesign #calculator .rayadah-calculator-form > label:first-of-type { grid-column:auto; } body.rayadh-redesign #calculator .rayadah-estimate-card > strong { margin-top:38px; } }
+
+/* Dashboard-inspired cloud calculator. */
+body.rayadh-redesign #calculator .rayadah-calculator {
+  padding:clamp(18px,2vw,30px);
+  gap:clamp(22px,3vw,48px);
+  border:1px solid rgba(142,207,237,.16);
+  border-radius:24px;
+  background:#091320!important;
+  box-shadow:0 28px 80px rgba(0,8,20,.3);
+}
+body.rayadh-redesign #calculator .rayadah-calculator-form {
+  padding:clamp(20px,2vw,32px);
+  border:0;
+  border-radius:14px;
+  background:#101d2d;
+}
+body.rayadh-redesign #calculator .rayadah-calculator-meta { border-color:rgba(187,220,237,.12); }
+body.rayadh-redesign #calculator .rayadah-calculator-form select { background-color:#0a1624; border-color:rgba(174,207,225,.23); border-radius:999px; }
+body.rayadh-redesign #calculator .rayadah-estimate-card {
+  height:auto;
+  padding:clamp(26px,2.5vw,40px);
+  border:1px solid rgba(170,234,255,.34);
+  border-radius:20px;
+  color:#fff;
+  background:radial-gradient(ellipse at 85% 10%,rgba(134,232,255,.55),transparent 48%),linear-gradient(145deg,#2baddc 0%,#0874be 58%,#07548d 100%);
+  box-shadow:0 20px 50px rgba(0,57,103,.24);
+}
+body.rayadh-redesign #calculator .rayadah-estimate-card > p,
+body.rayadh-redesign #calculator .rayadah-estimate-card dt,
+body.rayadh-redesign #calculator .rayadah-estimate-header > span { color:#e5f7ff; }
+body.rayadh-redesign #calculator .rayadah-estimate-card dl { border-color:rgba(228,247,255,.3); }
+body.rayadh-redesign #calculator .rayadah-billing-toggle { background:rgba(4,45,82,.32); border-color:rgba(222,247,255,.25); }
+body.rayadh-redesign #calculator .rayadah-billing-toggle button:not(.active) { color:#e0f3ff; }
+body.rayadh-redesign #calculator .rayadah-calculator-note { grid-column:2; margin:0; padding:0 4px 8px; }
+@media(max-width:1000px) { body.rayadh-redesign #calculator .rayadah-calculator-note { grid-column:1; } }
+body.rayadh-redesign #calculator .rayadah-calculator-form select { border-radius:8px; }
+body.rayadh-redesign #calculator .rayadah-billing-toggle button.active { background:#fff!important; color:#102235!important; }
+body.rayadh-redesign #calculator .rayadah-estimate-card > strong small { color:#fff!important; }
+body.rayadh-redesign #calculator .rayadah-estimate-card > strong,
+body.rayadh-redesign #calculator .rayadah-estimate-card > strong output { color:#fff!important; }
+body.rayadh-redesign #capabilities .cap-hover-video { position:absolute; z-index:2; inset:10% 10% calc(150px + 10%); width:80%; height:calc(80% - 150px); object-fit:cover; border-radius:12px; opacity:0; visibility:hidden; pointer-events:none; transition:opacity .35s ease,visibility .35s; }
+body.rayadh-redesign #capabilities .cap-motion-card.is-video-playing .cap-hover-video { opacity:1; visibility:visible; }
+body.rayadh-redesign #capabilities .cap-motion-card.is-video-playing::after { opacity:0; }
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign #capabilities .cap-hover-video { transition:none; } }
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(1) { --service-art:url('https://images.pexels.com/videos/7140928/pexels-photo-7140928.jpeg?auto=compress&dpr=1&h=750&w=1260'); }
+.rayadh-service-row h3 { font-size:clamp(25px,2.2vw,36px); letter-spacing:-.04em; }
+.rayadh-service-note { font-family:inherit; font-size:15px; font-weight:400; letter-spacing:normal; }
+.rayadh-service-row h3 { font-size:50px; }
+@media(max-width:600px) { .rayadh-service-row h3 { font-size:clamp(28px,7vw,42px); } }
+/* Consistent typography throughout the Rayadah Cloud page. */
+body.rayadh-redesign,
+body.rayadh-redesign :is(h1,h2,h3,h4,p,a,button,input,select,textarea,label,small,strong,output,dt,dd),
+body.rayadh-redesign :is(.pill,.rayadh-service-kicker,.rayadh-service-note) { font-family:'Manrope',sans-serif; }
+/* Pricing section background with soft transitions into adjacent sections. */
+body.rayadh-redesign #calculator.rayadah-calculator-section {
+  background:radial-gradient(ellipse 65% 45% at 75% 53%,rgba(20,115,170,.2),transparent 75%),linear-gradient(180deg,#151a2c 0%,#101e30 40%,#151a2c 100%)!important;
+}
+@media(min-width:851px) {
+  body.rayadh-redesign #capabilities.rayadah-capabilities { padding-bottom:70px!important; }
+  body.rayadh-redesign #calculator.rayadah-calculator-section { padding-top:90px!important; }
+}
+body.rayadh-redesign .rayadah-contact .contact-wrap {
+  background:radial-gradient(ellipse at 0% 100%,rgba(37,155,203,.4),transparent 55%),radial-gradient(ellipse at 100% 0%,rgba(34,143,198,.24),transparent 55%),linear-gradient(130deg,#0b192b,#10283b 60%,#0d2337)!important;
+}
+body.rayadh-redesign .journey-orbit-steps li { border-color:transparent!important; }
+body.rayadh-redesign .journey-orbit-steps li { border:1px solid rgba(85,211,255,.4)!important; background:radial-gradient(ellipse at 100% 100%,rgba(17,102,162,.64),transparent 70%),#102743; }
+
+body.rayadh-redesign .journey-orbit-steps li { border-color:transparent!important; }
+/* Slow horizontal movement within the contact panel. */
+body.rayadh-redesign .rayadah-contact .contact-wrap {
+  background-size:160% 100%,160% 100%,100% 100%!important;
+  animation:rayadh-contact-sideways 16s ease-in-out infinite alternate;
+}
+@keyframes rayadh-contact-sideways {
+  from { background-position:0% 100%,100% 0%,center; }
+  to { background-position:100% 100%,0% 0%,center; }
+}
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign .rayadah-contact .contact-wrap { animation:none; } }
+body.rayadh-redesign .rayadah-contact .contact-wrap::before {
+  display:block;
+  content:"";
+  position:absolute;
+  inset:-15% -35%;
+  z-index:-1;
+  pointer-events:none;
+  background:radial-gradient(ellipse 38% 65% at 35% 55%,rgba(49,190,236,.44),rgba(16,105,164,.2) 48%,transparent 75%);
+  animation:rayadh-contact-visible-glow 12s ease-in-out infinite alternate;
+}
+@keyframes rayadh-contact-visible-glow { from { transform:translateX(-15%); } to { transform:translateX(25%); } }
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign .rayadah-contact .contact-wrap::before { animation:none; } }
+
+body.rayadh-redesign .journey-centre-icon { background:#fff; -webkit-mask:url("data:image/svg+xml,%3Csvg%20width%3D%22170%22%20height%3D%22170%22%20viewBox%3D%2244.5537%2053.3621%2088.8203%2083.7799%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cpath%20d%3D%22M114.054%20108.242V107.952C114.054%20107.172%20113.534%20106.482%20112.764%20106.272L108.494%20105.112C108.114%20103.832%20107.594%20102.582%20106.954%20101.392L109.144%2097.5421C109.534%2096.8621%20109.424%2096.0021%20108.874%2095.4521L104.534%2091.1121C103.974%2090.5521%20103.124%2090.4421%20102.444%2090.8421L98.5937%2093.0421C97.4037%2092.4021%2096.1637%2091.8921%2094.8737%2091.4921L93.7137%2087.2221C93.5137%2086.4721%2092.8237%2085.9421%2092.0337%2085.9421H85.8937C85.1137%2085.9421%2084.4137%2086.4521%2084.2137%2087.2221L83.0537%2091.4921C81.7637%2091.8821%2080.5237%2092.4021%2079.3337%2093.0421L75.4837%2090.8421C74.8037%2090.4421%2073.9437%2090.5721%2073.3937%2091.1121L69.0537%2095.4521C68.4937%2096.0121%2068.3837%2096.8621%2068.7837%2097.5421L70.9737%20101.392C70.3337%20102.582%2069.8337%20103.832%2069.4337%20105.112L65.1637%20106.272C64.4137%20106.482%2063.8737%20107.162%2063.8737%20107.952V108.742C55.6837%20108.742%2049.0337%20102.082%2049.0337%2093.8821C49.0337%2087.6921%2052.8937%2082.2321%2058.5037%2080.0521C59.3437%2079.5621%2060.3337%2079.2821%2061.3837%2079.2821C61.6437%2079.2821%2061.9037%2079.3021%2062.1537%2079.3421C63.3937%2067.2721%2073.6137%2057.8321%2086.0037%2057.8321C95.1737%2057.8321%20103.154%2063.0021%20107.184%2070.5921C107.884%2070.3921%20108.624%2070.2921%20109.384%2070.2921C110.064%2070.2921%20110.714%2070.3721%20111.344%2070.5221C121.164%2071.3421%20128.894%2079.5721%20128.894%2089.5821C128.914%2098.5821%20122.644%20106.272%20114.054%20108.242ZM110.584%20112.782L106.624%20113.862C106.004%20114.032%20105.544%20114.512%20105.394%20115.122C104.984%20116.762%20104.344%20118.332%20103.464%20119.782C103.144%20120.312%20103.144%20120.992%20103.454%20121.542L105.484%20125.092L103.014%20127.562L99.4637%20125.532C98.9237%20125.212%2098.2537%20125.232%2097.7037%20125.542C96.2537%20126.412%2094.6837%20127.062%2093.0437%20127.462C92.4337%20127.622%2091.9537%20128.092%2091.7937%20128.692L90.7137%20132.652H87.2137L86.1337%20128.692C85.9737%20128.082%2085.4937%20127.622%2084.8837%20127.462C83.2437%20127.062%2081.6737%20126.412%2080.2237%20125.542C79.6937%20125.212%2079.0037%20125.212%2078.4637%20125.532L74.9137%20127.562L72.4437%20125.092L74.4737%20121.542C74.7837%20120.992%2074.7737%20120.322%2074.4637%20119.782C73.5837%20118.332%2072.9437%20116.762%2072.5337%20115.122C72.3837%20114.512%2071.9037%20114.032%2071.3037%20113.862L67.3437%20112.782V109.292L71.3037%20108.212C71.9237%20108.052%2072.3837%20107.572%2072.5337%20106.952C72.9437%20105.312%2073.5837%20103.742%2074.4637%20102.302C74.7837%20101.762%2074.7837%20101.082%2074.4737%20100.532L72.4437%2096.9821L74.9137%2094.5121L78.4637%2096.5521C79.0037%2096.8621%2079.6737%2096.8521%2080.2237%2096.5321C81.6737%2095.6621%2083.2437%2095.0221%2084.8837%2094.6121C85.4937%2094.4621%2085.9737%2093.9821%2086.1337%2093.3821L87.2137%2089.4221H90.7137L91.7937%2093.3821C91.9537%2093.9921%2092.4337%2094.4621%2093.0437%2094.6121C94.6837%2095.0221%2096.2537%2095.6621%2097.7037%2096.5321C98.2337%2096.8621%2098.9237%2096.8621%2099.4637%2096.5521L103.014%2094.5121L105.484%2096.9821L103.454%20100.532C103.144%20101.082%20103.154%20101.752%20103.464%20102.302C104.344%20103.742%20104.984%20105.312%20105.394%20106.952C105.544%20107.572%20106.024%20108.052%20106.624%20108.212L110.584%20109.292V112.782ZM109.754%2066.9721C109.534%2066.9721%20109.314%2067.0221%20109.124%2067.0921C104.244%2059.4621%2095.7137%2054.3621%2086.0037%2054.3621C72.7937%2054.3621%2061.7337%2063.7421%2059.1337%2076.2021C51.2037%2078.3221%2045.5537%2085.5721%2045.5537%2093.8821C45.5537%20103.992%2053.7737%20112.212%2063.8737%20112.212V114.102C63.8737%20114.872%2064.3937%20115.572%2065.1637%20115.782L69.4337%20116.942C69.8137%20118.222%2070.3337%20119.462%2070.9737%20120.652L68.7837%20124.502C68.3937%20125.182%2068.5037%20126.042%2069.0537%20126.592L73.3937%20130.932C73.9437%20131.492%2074.8037%20131.602%2075.4837%20131.212L79.3337%20129.012C80.5237%20129.652%2081.7637%20130.162%2083.0537%20130.552L84.2137%20134.852C84.4137%20135.602%2085.1037%20136.142%2085.8937%20136.142H92.0337C92.8137%20136.142%2093.5137%20135.622%2093.7137%20134.852L94.8737%20130.582C96.1637%20130.202%2097.4037%20129.682%2098.5937%20129.042L102.444%20131.232C103.124%20131.622%20103.974%20131.512%20104.534%20130.962L108.874%20126.622C109.434%20126.062%20109.544%20125.212%20109.144%20124.532L106.954%20120.682C107.594%20119.492%20108.094%20118.252%20108.494%20116.962L112.764%20115.802C113.514%20115.602%20114.054%20114.912%20114.054%20114.122V111.772C124.594%20109.752%20132.374%20100.482%20132.374%2089.6021C132.374%2077.1121%20122.234%2066.9721%20109.754%2066.9721Z%22%20fill%3D%22white%22%2F%3E%0A%3Cpath%20d%3D%22M88.9629%20120.062C83.9829%20120.062%2079.9329%20116.012%2079.9329%20111.042C79.9329%20106.072%2083.9929%20102.012%2088.9629%20102.012C93.9329%20102.012%2097.9929%20106.072%2097.9929%20111.042C97.9929%20116.012%2093.9429%20120.062%2088.9629%20120.062ZM88.9629%2098.542C82.0629%2098.542%2076.4629%20104.152%2076.4629%20111.042C76.4629%20117.932%2082.0829%20123.552%2088.9629%20123.552C95.8629%20123.552%20101.473%20117.932%20101.473%20111.042C101.473%20104.142%2095.8629%2098.542%2088.9629%2098.542Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E%0A") center / contain no-repeat; mask:url("data:image/svg+xml,%3Csvg%20width%3D%22170%22%20height%3D%22170%22%20viewBox%3D%2244.5537%2053.3621%2088.8203%2083.7799%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cpath%20d%3D%22M114.054%20108.242V107.952C114.054%20107.172%20113.534%20106.482%20112.764%20106.272L108.494%20105.112C108.114%20103.832%20107.594%20102.582%20106.954%20101.392L109.144%2097.5421C109.534%2096.8621%20109.424%2096.0021%20108.874%2095.4521L104.534%2091.1121C103.974%2090.5521%20103.124%2090.4421%20102.444%2090.8421L98.5937%2093.0421C97.4037%2092.4021%2096.1637%2091.8921%2094.8737%2091.4921L93.7137%2087.2221C93.5137%2086.4721%2092.8237%2085.9421%2092.0337%2085.9421H85.8937C85.1137%2085.9421%2084.4137%2086.4521%2084.2137%2087.2221L83.0537%2091.4921C81.7637%2091.8821%2080.5237%2092.4021%2079.3337%2093.0421L75.4837%2090.8421C74.8037%2090.4421%2073.9437%2090.5721%2073.3937%2091.1121L69.0537%2095.4521C68.4937%2096.0121%2068.3837%2096.8621%2068.7837%2097.5421L70.9737%20101.392C70.3337%20102.582%2069.8337%20103.832%2069.4337%20105.112L65.1637%20106.272C64.4137%20106.482%2063.8737%20107.162%2063.8737%20107.952V108.742C55.6837%20108.742%2049.0337%20102.082%2049.0337%2093.8821C49.0337%2087.6921%2052.8937%2082.2321%2058.5037%2080.0521C59.3437%2079.5621%2060.3337%2079.2821%2061.3837%2079.2821C61.6437%2079.2821%2061.9037%2079.3021%2062.1537%2079.3421C63.3937%2067.2721%2073.6137%2057.8321%2086.0037%2057.8321C95.1737%2057.8321%20103.154%2063.0021%20107.184%2070.5921C107.884%2070.3921%20108.624%2070.2921%20109.384%2070.2921C110.064%2070.2921%20110.714%2070.3721%20111.344%2070.5221C121.164%2071.3421%20128.894%2079.5721%20128.894%2089.5821C128.914%2098.5821%20122.644%20106.272%20114.054%20108.242ZM110.584%20112.782L106.624%20113.862C106.004%20114.032%20105.544%20114.512%20105.394%20115.122C104.984%20116.762%20104.344%20118.332%20103.464%20119.782C103.144%20120.312%20103.144%20120.992%20103.454%20121.542L105.484%20125.092L103.014%20127.562L99.4637%20125.532C98.9237%20125.212%2098.2537%20125.232%2097.7037%20125.542C96.2537%20126.412%2094.6837%20127.062%2093.0437%20127.462C92.4337%20127.622%2091.9537%20128.092%2091.7937%20128.692L90.7137%20132.652H87.2137L86.1337%20128.692C85.9737%20128.082%2085.4937%20127.622%2084.8837%20127.462C83.2437%20127.062%2081.6737%20126.412%2080.2237%20125.542C79.6937%20125.212%2079.0037%20125.212%2078.4637%20125.532L74.9137%20127.562L72.4437%20125.092L74.4737%20121.542C74.7837%20120.992%2074.7737%20120.322%2074.4637%20119.782C73.5837%20118.332%2072.9437%20116.762%2072.5337%20115.122C72.3837%20114.512%2071.9037%20114.032%2071.3037%20113.862L67.3437%20112.782V109.292L71.3037%20108.212C71.9237%20108.052%2072.3837%20107.572%2072.5337%20106.952C72.9437%20105.312%2073.5837%20103.742%2074.4637%20102.302C74.7837%20101.762%2074.7837%20101.082%2074.4737%20100.532L72.4437%2096.9821L74.9137%2094.5121L78.4637%2096.5521C79.0037%2096.8621%2079.6737%2096.8521%2080.2237%2096.5321C81.6737%2095.6621%2083.2437%2095.0221%2084.8837%2094.6121C85.4937%2094.4621%2085.9737%2093.9821%2086.1337%2093.3821L87.2137%2089.4221H90.7137L91.7937%2093.3821C91.9537%2093.9921%2092.4337%2094.4621%2093.0437%2094.6121C94.6837%2095.0221%2096.2537%2095.6621%2097.7037%2096.5321C98.2337%2096.8621%2098.9237%2096.8621%2099.4637%2096.5521L103.014%2094.5121L105.484%2096.9821L103.454%20100.532C103.144%20101.082%20103.154%20101.752%20103.464%20102.302C104.344%20103.742%20104.984%20105.312%20105.394%20106.952C105.544%20107.572%20106.024%20108.052%20106.624%20108.212L110.584%20109.292V112.782ZM109.754%2066.9721C109.534%2066.9721%20109.314%2067.0221%20109.124%2067.0921C104.244%2059.4621%2095.7137%2054.3621%2086.0037%2054.3621C72.7937%2054.3621%2061.7337%2063.7421%2059.1337%2076.2021C51.2037%2078.3221%2045.5537%2085.5721%2045.5537%2093.8821C45.5537%20103.992%2053.7737%20112.212%2063.8737%20112.212V114.102C63.8737%20114.872%2064.3937%20115.572%2065.1637%20115.782L69.4337%20116.942C69.8137%20118.222%2070.3337%20119.462%2070.9737%20120.652L68.7837%20124.502C68.3937%20125.182%2068.5037%20126.042%2069.0537%20126.592L73.3937%20130.932C73.9437%20131.492%2074.8037%20131.602%2075.4837%20131.212L79.3337%20129.012C80.5237%20129.652%2081.7637%20130.162%2083.0537%20130.552L84.2137%20134.852C84.4137%20135.602%2085.1037%20136.142%2085.8937%20136.142H92.0337C92.8137%20136.142%2093.5137%20135.622%2093.7137%20134.852L94.8737%20130.582C96.1637%20130.202%2097.4037%20129.682%2098.5937%20129.042L102.444%20131.232C103.124%20131.622%20103.974%20131.512%20104.534%20130.962L108.874%20126.622C109.434%20126.062%20109.544%20125.212%20109.144%20124.532L106.954%20120.682C107.594%20119.492%20108.094%20118.252%20108.494%20116.962L112.764%20115.802C113.514%20115.602%20114.054%20114.912%20114.054%20114.122V111.772C124.594%20109.752%20132.374%20100.482%20132.374%2089.6021C132.374%2077.1121%20122.234%2066.9721%20109.754%2066.9721Z%22%20fill%3D%22white%22%2F%3E%0A%3Cpath%20d%3D%22M88.9629%20120.062C83.9829%20120.062%2079.9329%20116.012%2079.9329%20111.042C79.9329%20106.072%2083.9929%20102.012%2088.9629%20102.012C93.9329%20102.012%2097.9929%20106.072%2097.9929%20111.042C97.9929%20116.012%2093.9429%20120.062%2088.9629%20120.062ZM88.9629%2098.542C82.0629%2098.542%2076.4629%20104.152%2076.4629%20111.042C76.4629%20117.932%2082.0829%20123.552%2088.9629%20123.552C95.8629%20123.552%20101.473%20117.932%20101.473%20111.042C101.473%20104.142%2095.8629%2098.542%2088.9629%2098.542Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E%0A") center / contain no-repeat; }
+
+/* Photo-led banner treatment. */
+body.rayadh-redesign .rayadah-hero::before {
+  background:linear-gradient(to bottom,transparent 62%,#151a2c 100%),linear-gradient(90deg,rgba(3,15,29,.97) 0%,rgba(4,21,38,.93) 34%,rgba(4,27,46,.52) 68%,rgba(3,14,28,.35) 100%),url('https://images.pexels.com/photos/6466141/pexels-photo-6466141.jpeg?auto=compress&cs=tinysrgb&w=1920') center / cover no-repeat!important;
+}
+body.rayadh-redesign .rayadah-hero .platform-hero-image { visibility:hidden; }
+/* Cyan brand tint over the banner photograph. */
+body.rayadh-redesign .rayadah-hero::before {
+  background:linear-gradient(to bottom,transparent 62%,#151a2c 100%),linear-gradient(90deg,rgba(3,15,29,.96) 0%,rgba(4,21,38,.87) 34%,rgba(4,27,46,.47) 68%,rgba(3,14,28,.32) 100%),radial-gradient(ellipse at 72% 50%,rgba(30,180,230,.58),transparent 70%),url('https://images.pexels.com/photos/6466141/pexels-photo-6466141.jpeg?auto=compress&cs=tinysrgb&w=1920') center / cover no-repeat!important;
+}
+
+/* Reference-inspired contact section in Rayadah navy and cyan. */
+body.rayadh-redesign .rayadah-contact .contact-wrap {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  border:1px solid rgba(122,204,239,.2);
+  border-radius:28px;
+  padding:clamp(28px,4vw,64px)!important;
+  background:linear-gradient(135deg,#08121f 0%,#0b1b2d 55%,#102b40 100%)!important;
+  animation:none;
+}
+body.rayadh-redesign .rayadah-contact .contact-wrap::before {
+  display:block;
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  animation:none;
+  background:linear-gradient(125deg,transparent 28%,rgba(85,211,255,.055) 28.2%,transparent 29%,transparent 48%,rgba(85,211,255,.045) 48.2%,transparent 49%),linear-gradient(rgba(125,190,220,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(125,190,220,.035) 1px,transparent 1px);
+  background-size:auto,72px 72px,72px 72px;
+}
+body.rayadh-redesign .rayadah-contact .rayadh-contact-copy { align-self:start; max-width:650px; }
+body.rayadh-redesign .rayadah-contact .rayadh-contact-copy h2 { max-width:11.5ch; line-height:1.05; }
+body.rayadh-redesign .rayadah-contact .rayadh-contact-copy p { max-width:48ch; margin-top:28px; color:#bfccd7; }
+body.rayadh-redesign .rayadah-contact .contact-form { border-radius:28px; }
+@media(min-width:1001px) { body.rayadh-redesign .rayadah-contact .contact-wrap { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(40px,5vw,90px); align-items:start; } }
+@media(max-width:1000px) { body.rayadh-redesign .rayadah-contact .contact-wrap { display:grid; grid-template-columns:1fr; gap:36px; } body.rayadh-redesign .rayadah-contact .rayadh-contact-copy,body.rayadh-redesign .rayadah-contact .contact-form { grid-column:auto; grid-row:auto; } }
+@media(max-width:600px) { body.rayadh-redesign .rayadah-contact .contact-wrap { padding:24px!important; } body.rayadh-redesign .rayadah-contact .contact-form { border-radius:20px; } }
+/* Full-width contact background with consistent page gutters for content. */
+body.rayadh-redesign .rayadah-contact { padding-left:0!important; padding-right:0!important; }
+body.rayadh-redesign .rayadah-contact .contact-wrap { width:100%!important; max-width:none!important; border-radius:0; padding-left:var(--page-gutter)!important; padding-right:var(--page-gutter)!important; }
+@media(max-width:600px) { body.rayadh-redesign .rayadah-contact .contact-wrap { padding-left:24px!important; padding-right:24px!important; } }
+
+/* Full-width contact section using the supplied texture and Rayadah colors. */
+body.rayadh-redesign .rayadah-contact { width:100%; max-width:none; padding-inline:0!important; }
+body.rayadh-redesign .rayadah-contact .contact-wrap {
+  width:100%!important;
+  max-width:none!important;
+  border:0;
+  border-radius:0;
+  background:linear-gradient(115deg,rgba(8,26,45,.72),rgba(13,48,73,.47) 48%,rgba(7,25,42,.68)),radial-gradient(ellipse at 78% 18%,rgba(85,211,255,.19),transparent 55%),url('assets/rayadh-contact-reference-texture.png') center / cover no-repeat!important;
+  animation:none;
+}
+body.rayadh-redesign .rayadah-contact .contact-wrap::before { display:none; }
+/* Override the shared content gutters for this edge-to-edge section. */
+body.rayadh-redesign section.rayadah-contact.contact.section-shell:not(:has(> .site-header)) {
+  width:100%;
+  max-width:none;
+  margin-inline:0;
+  padding-left:0!important;
+  padding-right:0!important;
+}
+@media(min-width:1001px) {
+  body.rayadh-redesign .rayadah-contact .contact-wrap { align-items:center; }
+  body.rayadh-redesign .rayadah-contact .rayadh-contact-copy { align-self:center; }
+}
+body.rayadh-redesign .rayadah-contact .contact-wrap { background:#05070b url('assets/rayadh-contact-reference-texture.png') center / cover no-repeat!important; }
+body.rayadh-redesign .rayadah-contact .contact-wrap { padding-top:clamp(90px,8vw,150px)!important; padding-bottom:clamp(90px,8vw,150px)!important; }
+@media(max-width:600px) { body.rayadh-redesign .rayadah-contact .contact-wrap { padding-top:70px!important; padding-bottom:70px!important; } }
+@media(min-width:1001px) { body.rayadh-redesign .rayadah-contact .contact-form { width:85%; max-width:650px; justify-self:end; } }
+@media(min-width:1001px) { body.rayadh-redesign .rayadah-contact .rayadh-contact-copy h2 { max-width:18ch; } }
+/* Restore the earlier inset footer panel. */
+body.rayadh-redesign .rayadh-footer-background .site-footer {
+  width:calc(100% - (var(--page-gutter) * 2))!important;
+  margin-inline:auto;
+  border-radius:30px;
+  background:linear-gradient(135deg,#10283c 0%,#12344c 55%,#17465f 100%)!important;
+  padding-inline:clamp(24px,2vw,32px);
+}
+body.rayadh-redesign .rayadh-footer-background .site-footer::before,
+body.rayadh-redesign .rayadh-footer-background .site-footer::after { display:none; }
+body.rayadh-redesign .rayadh-footer-background .site-footer::before,
+body.rayadh-redesign .rayadh-footer-background .site-footer::after { display:block; }
+body.rayadh-redesign .rayadh-footer-background .site-footer { background:#151a2c!important; }
+body.rayadh-redesign .rayadh-footer-background { padding-top:280px; padding-bottom:60px; }
+@media(max-width:600px) { body.rayadh-redesign .rayadh-footer-background { padding-bottom:32px; } }
+body.rayadh-redesign .rayadah-contact .contact-form {
+  background:linear-gradient(135deg,rgba(132,177,199,.2),rgba(28,54,72,.3))!important;
+  -webkit-backdrop-filter:blur(20px) saturate(135%);
+  backdrop-filter:blur(20px) saturate(135%);
+  border:1px solid rgba(211,237,249,.25)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 18px 50px rgba(0,7,18,.2);
+}
+/* Keep the lower-page background stationary as the form and footer pass over it. */
+@media(min-width:851px) {
+  body.rayadh-redesign .rayadh-footer-background { background-attachment:fixed,fixed,fixed; }
+  body.rayadh-redesign .rayadah-contact .contact-wrap { background-attachment:fixed!important; }
+}
+/* Continue the lower-page glow into the space above the contact panel. */
+body.rayadh-redesign section.rayadah-contact.contact.section-shell {
+  background:linear-gradient(to bottom,#151a2c 0%,rgba(21,26,44,.4) 38%,transparent 100%),radial-gradient(ellipse at 50% 90%,rgba(85,211,255,.35),rgba(27,145,213,.2) 38%,transparent 75%),url('assets/rayadhcloud-banner-gradient.png') center bottom / cover no-repeat!important;
+}
+@media(min-width:851px) { body.rayadh-redesign section.rayadah-contact.contact.section-shell { background-attachment:scroll,fixed,fixed!important; } }
+body.rayadh-redesign section.rayadah-contact.contact.section-shell {
+  background:linear-gradient(to bottom,rgba(21,26,44,.7) 0%,rgba(21,26,44,.14) 55%,transparent 100%),radial-gradient(ellipse at 50% 75%,rgba(85,211,255,.58),rgba(27,145,213,.36) 38%,transparent 78%),url('assets/rayadhcloud-banner-gradient.png') center bottom / cover no-repeat!important;
+}
+/* Prevent the contact section and footer backgrounds from forming a bright seam. */
+body.rayadh-redesign section.rayadah-contact.contact.section-shell { padding-bottom:0!important; }
+body.rayadh-redesign .rayadh-footer-background { margin-top:0; padding-top:60px; }
+body.rayadh-redesign .rayadah-contact .contact-wrap { background:#071727 url('assets/rayadh-contact-background-new.png') center / cover no-repeat!important; }
+@media(min-width:851px) { body.rayadh-redesign .rayadah-contact .contact-wrap { background-attachment:fixed!important; } }
+/* Full-width footer flush with the contact section. */
+body.rayadh-redesign .rayadh-footer-background { margin-top:0; padding-top:0; padding-bottom:0; }
+body.rayadh-redesign .rayadh-footer-background .site-footer { width:100%!important; max-width:none; margin:0; border-radius:0; padding-left:var(--page-gutter); padding-right:var(--page-gutter); }
+@media(max-width:600px) { body.rayadh-redesign .rayadh-footer-background { padding-bottom:0; } body.rayadh-redesign .rayadh-footer-background .site-footer { padding-left:24px; padding-right:24px; } }
+body.rayadh-redesign .rayadah-contact .contact-form { background:#101e30!important; }
+body.rayadh-redesign .rayadah-contact .contact-form { background:rgba(16,30,48,.58)!important; -webkit-backdrop-filter:blur(18px); backdrop-filter:blur(18px); }
+/* Match the artwork proportions so the whole image stays visible. */
+.rayadh-service-row::after { width:clamp(150px,16vw,240px); aspect-ratio:1; background-size:85% auto; background-position:center; }
+
+/* Service photography with a restrained Rayadah navy and cyan treatment. */
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(1) { --service-art:url('https://images.pexels.com/videos/7140928/pexels-photo-7140928.jpeg?auto=compress&dpr=1&h=750&w=1260'); }
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(2) { --service-art:url('https://images.pexels.com/photos/37730212/pexels-photo-37730212.jpeg?auto=compress&cs=tinysrgb&w=1600'); }
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(3) { --service-art:url('https://images.pexels.com/photos/37605911/pexels-photo-37605911.jpeg?auto=compress&cs=tinysrgb&w=1600'); }
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(4) { --service-art:url('https://images.pexels.com/photos/12969403/pexels-photo-12969403.jpeg?auto=compress&cs=tinysrgb&w=1600'); }
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(5) { --service-art:url('https://images.pexels.com/photos/6424590/pexels-photo-6424590.jpeg?auto=compress&cs=tinysrgb&w=1600'); }
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(6) { --service-art:url('https://images.pexels.com/photos/17489156/pexels-photo-17489156.jpeg?auto=compress&cs=tinysrgb&w=1600'); }
+body.rayadh-redesign #capabilities .cap-motion-card::before { background-image:linear-gradient(135deg,rgba(3,16,31,.36),rgba(5,39,57,.20)),var(--service-art); }
+body.rayadh-redesign #capabilities .cap-motion-card::after { background-image:linear-gradient(rgba(3,28,45,.08),rgba(3,28,45,.08)),var(--service-art); }
+
+/* Data-centre motion behind the banner, with a still fallback. */
+body.rayadh-redesign .rayadah-hero .rayadah-hero-media { position:absolute; inset:0 0 -240px; z-index:0; overflow:hidden; pointer-events:none; background:#061321 url('https://images.pexels.com/photos/6466141/pexels-photo-6466141.jpeg?auto=compress&cs=tinysrgb&w=1920') center / cover no-repeat; }
+body.rayadh-redesign .rayadah-hero .rayadah-hero-media video { width:100%; height:100%; display:block; object-fit:cover; }
+body.rayadh-redesign .rayadah-hero::before { z-index:1!important; background:linear-gradient(to bottom,transparent 62%,#151a2c 100%),linear-gradient(90deg,rgba(3,15,29,.74) 0%,rgba(4,21,38,.53) 34%,rgba(4,27,46,.16) 68%,rgba(3,14,28,.10) 100%),radial-gradient(ellipse at 72% 50%,rgba(30,180,230,.30),transparent 70%)!important; }
+body.rayadh-redesign .rayadah-hero .rayadah-about-intro { position:relative; z-index:2; }
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign .rayadah-hero .rayadah-hero-media video { display:none; } }
+
+/* Keep the SaaS photograph aligned with the gallery’s navy and cyan palette. */
+body.rayadh-redesign #capabilities .cap-motion-card:nth-child(4)::before, body.rayadh-redesign #capabilities .cap-motion-card:nth-child(4)::after { background-image:linear-gradient(135deg,rgba(3,19,37,.42),rgba(5,47,67,.23)),var(--service-art); }
+
+
+/* Updated CTA banner artwork. */
+body.rayadh-redesign .rayadah-contact .contact-wrap { background-image:url('assets/rayadah-cta-banner-v2.png')!important; }
+
+/* Solid background around the contact and footer sections. */
+body.rayadh-redesign section.rayadah-contact.contact.section-shell,
+body.rayadh-redesign .rayadh-footer-background { background:#151a2c!important; }
+
+/* Cloud journey: four visual steps. */
+body.rayadh-redesign #journey .journey-cards { list-style:none; padding:0; margin:clamp(48px,5vw,80px) auto 0; max-width:1400px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+body.rayadh-redesign #journey .journey-card { min-width:0; min-height:390px; position:relative; overflow:hidden; display:flex; flex-direction:column; align-items:center; text-align:center; padding:38px 34px 0; border-radius:28px; border:1px solid rgba(132,187,213,.14); background:#0a1421; }
+body.rayadh-redesign #journey .journey-card:nth-child(2), body.rayadh-redesign #journey .journey-card:nth-child(3) { background:#0c1b2b; }
+body.rayadh-redesign #journey .journey-card-copy { position:relative; z-index:1; }
+body.rayadh-redesign #journey .journey-card-copy > span { color:#55d3ff; font-size:12px; font-weight:700; letter-spacing:.12em; }
+body.rayadh-redesign #journey .journey-card h3 { color:#f3f7fa; font-size:clamp(23px,2vw,30px); line-height:1.15; font-weight:500; letter-spacing:-.025em; margin:14px 0 8px; }
+body.rayadh-redesign #journey .journey-card p { color:#aebdca; font-size:15px; line-height:1.5; margin:0; }
+body.rayadh-redesign #journey .journey-card-visual { position:relative; display:grid; place-items:center; width:min(260px,70%); flex:1; min-height:200px; }
+body.rayadh-redesign #journey .journey-card-visual::before, body.rayadh-redesign #journey .journey-card-visual::after { content:""; position:absolute; width:180px; height:180px; border:1px solid rgba(85,211,255,.18); border-radius:50%; }
+body.rayadh-redesign #journey .journey-card-visual::after { width:135px; height:135px; border-color:rgba(85,211,255,.1); }
+body.rayadh-redesign #journey .journey-card-icon { width:72px; height:72px; z-index:1; background:#55d3ff; mask:var(--journey-icon) center/contain no-repeat; -webkit-mask:var(--journey-icon) center/contain no-repeat; }
+body.rayadh-redesign #journey .journey-card-number { position:absolute; right:0; bottom:28px; color:rgba(168,212,231,.18); font-size:48px; font-weight:300; letter-spacing:-.06em; }
+body.rayadh-redesign #journey .journey-card--assess { --journey-icon:url('assets/icons/strategic.svg'); }
+body.rayadh-redesign #journey .journey-card--design { --journey-icon:url('assets/icons/servers.svg'); }
+body.rayadh-redesign #journey .journey-card--move { --journey-icon:url('assets/icons/database-sync.svg'); }
+body.rayadh-redesign #journey .journey-card--operate { --journey-icon:url('assets/icons/operations.svg'); }
+@media(max-width:700px) { body.rayadh-redesign #journey .journey-cards { grid-template-columns:1fr; gap:14px; } body.rayadh-redesign #journey .journey-card { min-height:325px; padding:30px 24px 0; } }
+
+/* Journey panels with a shared glow at their centre. */
+body.rayadh-redesign #journey .journey-cards { max-width:920px; gap:6px; }
+body.rayadh-redesign #journey .journey-card { min-height:230px; padding:22px 28px 26px; border:0; border-radius:0; justify-content:center; background-color:#030a11; }
+body.rayadh-redesign #journey .journey-card:nth-child(1) { background:radial-gradient(ellipse at 100% 100%,rgba(51,185,234,.7),rgba(10,45,65,.65) 30%,transparent 76%),#030a11; border-bottom-right-radius:15px; }
+body.rayadh-redesign #journey .journey-card:nth-child(2) { background:radial-gradient(ellipse at 0% 100%,rgba(51,185,234,.7),rgba(10,45,65,.65) 30%,transparent 76%),#030a11; border-bottom-left-radius:15px; }
+body.rayadh-redesign #journey .journey-card:nth-child(3) { background:radial-gradient(ellipse at 100% 0%,rgba(51,185,234,.7),rgba(10,45,65,.65) 30%,transparent 76%),#030a11; border-top-right-radius:15px; }
+body.rayadh-redesign #journey .journey-card:nth-child(4) { background:radial-gradient(ellipse at 0% 0%,rgba(51,185,234,.7),rgba(10,45,65,.65) 30%,transparent 76%),#030a11; border-top-left-radius:15px; }
+body.rayadh-redesign #journey .journey-card-copy { order:2; }
+body.rayadh-redesign #journey .journey-card-copy > span, body.rayadh-redesign #journey .journey-card-number { display:none; }
+body.rayadh-redesign #journey .journey-card h3 { margin:10px 0 6px; font-size:clamp(19px,1.7vw,24px); }
+body.rayadh-redesign #journey .journey-card p { max-width:330px; margin:auto; font-size:14px; }
+body.rayadh-redesign #journey .journey-card-visual { order:1; flex:none; width:70px; min-height:70px; }
+body.rayadh-redesign #journey .journey-card-visual::before, body.rayadh-redesign #journey .journey-card-visual::after { display:none; }
+body.rayadh-redesign #journey .journey-card-icon { width:54px; height:54px; background:linear-gradient(145deg,#e0f7ff,#55d3ff 48%,#0775b7); filter:drop-shadow(0 4px 7px rgba(0,129,210,.35)); }
+@media(max-width:700px) { body.rayadh-redesign #journey .journey-cards { grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; } body.rayadh-redesign #journey .journey-card { min-height:215px; padding:20px 14px; } body.rayadh-redesign #journey .journey-card h3 { font-size:18px; } body.rayadh-redesign #journey .journey-card p { font-size:13px; } }
+@media(max-width:420px) { body.rayadh-redesign #journey .journey-cards { grid-template-columns:1fr; } body.rayadh-redesign #journey .journey-card { border-radius:12px!important; } }
+
+/* Curved journey cards with the reference's lower-left cyan glow. */
+body.rayadh-redesign #journey .journey-cards { gap:16px; }
+body.rayadh-redesign #journey .journey-card:nth-child(n) {
+  min-height:270px;
+  padding:32px 36px 28px;
+  border:0;
+  border-radius:18px 85% 20px 20px / 18px 78% 20px 20px;
+  background:radial-gradient(ellipse at 0% 115%,#40b5dc 0%,#1d6585 30%,#0b2134 67%,#070c18 100%);
+}
+@media(max-width:700px) {
+  body.rayadh-redesign #journey .journey-card:nth-child(n) { min-height:230px; padding:25px 18px; border-radius:14px 75% 16px 16px / 14px 65% 16px 16px; }
+}
+@media(max-width:420px) {
+  body.rayadh-redesign #journey .journey-card:nth-child(n) { border-radius:14px 75% 16px 16px / 14px 65% 16px 16px!important; }
+}
+
+/* Mirror each panel toward the centre of the four-card composition. */
+body.rayadh-redesign #journey .journey-card:nth-child(1) {
+  border-radius:85% 18px 20px 20px / 78% 18px 20px 20px;
+  background:radial-gradient(ellipse at 100% 115%,#40b5dc 0%,#1d6585 30%,#0b2134 67%,#070c18 100%);
+}
+body.rayadh-redesign #journey .journey-card:nth-child(3) {
+  border-radius:20px 20px 18px 85% / 20px 20px 18px 78%;
+  background:radial-gradient(ellipse at 100% -15%,#40b5dc 0%,#1d6585 30%,#0b2134 67%,#070c18 100%);
+}
+body.rayadh-redesign #journey .journey-card:nth-child(4) {
+  border-radius:20px 20px 85% 18px / 20px 20px 78% 18px;
+  background:radial-gradient(ellipse at 0% -15%,#40b5dc 0%,#1d6585 30%,#0b2134 67%,#070c18 100%);
+}
+@media(max-width:700px) {
+  body.rayadh-redesign #journey .journey-card:nth-child(1) { border-radius:75% 14px 16px 16px / 65% 14px 16px 16px; }
+  body.rayadh-redesign #journey .journey-card:nth-child(3) { border-radius:16px 16px 14px 75% / 16px 16px 14px 65%; }
+  body.rayadh-redesign #journey .journey-card:nth-child(4) { border-radius:16px 16px 75% 14px / 16px 16px 65% 14px; }
+}
+@media(max-width:420px) {
+  body.rayadh-redesign #journey .journey-card:nth-child(n) { border-radius:14px 75% 16px 16px / 14px 65% 16px 16px!important; background:radial-gradient(ellipse at 0% 115%,#40b5dc 0%,#1d6585 30%,#0b2134 67%,#070c18 100%); }
+}
+
+/* Clear, service-specific icons above each journey step. */
+body.rayadh-redesign #journey .journey-card-visual { width:84px; min-height:84px; }
+body.rayadh-redesign #journey .journey-card-icon { display:block; width:68px; height:68px; background:#65d9ff; -webkit-mask-image:var(--journey-icon); mask-image:var(--journey-icon); -webkit-mask-size:contain; mask-size:contain; -webkit-mask-position:center; mask-position:center; -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat; filter:drop-shadow(0 2px 8px rgba(29,176,235,.5)); }
+
+/* Glass icons for each cloud journey step. */
+body.rayadh-redesign #journey .journey-card-icon { width:84px; height:84px; background:var(--journey-glass) center / contain no-repeat; -webkit-mask:none; mask:none; filter:none; }
+body.rayadh-redesign #journey .journey-card--assess { --journey-glass:url('assets/journey-glass-assess.png'); }
+body.rayadh-redesign #journey .journey-card--design { --journey-glass:url('assets/journey-glass-design.png'); }
+body.rayadh-redesign #journey .journey-card--move { --journey-glass:url('assets/journey-glass-move.png'); }
+body.rayadh-redesign #journey .journey-card--operate { --journey-glass:url('assets/journey-glass-operate.png'); }
+
+/* Larger cyan glass icons for the cloud journey. */
+body.rayadh-redesign #journey .journey-card-visual { width:120px; min-height:120px; }
+body.rayadh-redesign #journey .journey-card-icon { width:120px; height:120px; filter:hue-rotate(-18deg) saturate(1.15) brightness(1.12); }
+
+/* Let the FAQ section sit directly on the page background. */
+body.rayadh-redesign #faqs.rayadah-faqs { background:transparent!important; border-radius:0; }
+
+/* The FAQ panel scrolls over the cloud journey on larger screens. */
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #journey { position:sticky; top:-35vh; z-index:0; }
+  body.rayadh-redesign #faqs.rayadah-faqs { position:relative; z-index:1; width:100%!important; margin-inline:0!important; background:#151a2c!important; }
+}
+
+/* An asymmetric blue wash that grows from the dark top of the FAQ section. */
+body.rayadh-redesign #faqs.rayadah-faqs {
+  background:linear-gradient(0deg,#111828 0%,rgba(13,26,43,.92) 18%,rgba(8,38,61,.40) 55%,rgba(9,30,49,.55) 100%),radial-gradient(ellipse 72% 65% at 72% 2%,rgba(58,187,232,.70) 0%,rgba(15,114,171,.48) 38%,transparent 77%),radial-gradient(ellipse 55% 55% at 12% 14%,rgba(21,115,157,.48),transparent 75%),#101829!important;
+}
+
+/* Give each journey step a clear, readable card. */
+body.rayadh-redesign #journey .journey-cards { max-width:1120px; gap:16px; }
+body.rayadh-redesign #journey .journey-card:nth-child(n) { min-height:300px; padding:30px 32px; border-radius:24px; border:1px solid rgba(85,211,255,.14); background:radial-gradient(ellipse at 50% 110%,rgba(41,159,205,.32),transparent 68%),#0b1828; }
+body.rayadh-redesign #journey .journey-card-copy { width:100%; }
+body.rayadh-redesign #journey .journey-card p { max-width:100%; }
+@media(max-width:700px) { body.rayadh-redesign #journey .journey-card:nth-child(n) { min-height:260px; padding:24px 16px; border-radius:20px; } }
+@media(max-width:420px) { body.rayadh-redesign #journey .journey-card:nth-child(n) { border-radius:20px!important; } }
+
+/* A single video panel for the cloud journey. */
+body.rayadh-redesign #journey .journey-video-panel { position:relative; width:min(100%,1400px); aspect-ratio:16 / 6.6; margin:clamp(45px,5vw,80px) auto 0; overflow:hidden; border-radius:24px; background:#081725 url('https://images.pexels.com/videos/7140928/pexels-photo-7140928.jpeg?auto=compress&dpr=1&h=750&w=1260') center / cover no-repeat; }
+body.rayadh-redesign #journey .journey-video-panel img { display:block; width:100%; height:100%; object-fit:cover; filter:saturate(.9) brightness(.78); }
+@media(max-width:700px) { body.rayadh-redesign #journey .journey-video-panel { aspect-ratio:4 / 2.8; border-radius:18px; } }
+
+/* Hold the journey section longer before the FAQ panel overlaps it. */
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #journey { padding-bottom:35vh!important; }
+}
+
+body.rayadh-redesign #journey .journey-video-panel { width:100%; max-width:none; }
+
+/* Journey details below the video. */
+body.rayadh-redesign #journey .journey-video-steps { list-style:none; margin:0; padding:clamp(34px,4vw,64px) 0 0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(24px,3vw,56px); }
+body.rayadh-redesign #journey .journey-video-steps li { min-width:0; }
+body.rayadh-redesign #journey .journey-video-steps img { display:block; width:34px; height:34px; object-fit:contain; filter:brightness(0) saturate(100%) invert(75%) sepia(54%) saturate(1111%) hue-rotate(158deg) brightness(103%); }
+body.rayadh-redesign #journey .journey-video-steps h3 { margin:22px 0 10px; color:#f3f6fa; font-size:clamp(20px,1.5vw,25px); line-height:1.2; font-weight:500; }
+body.rayadh-redesign #journey .journey-video-steps p { margin:0; color:#abb9c8; font-size:15px; line-height:1.55; }
+@media(max-width:850px) { body.rayadh-redesign #journey .journey-video-steps { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:32px; } }
+@media(max-width:480px) { body.rayadh-redesign #journey .journey-video-steps { grid-template-columns:1fr; } }
+
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #journey { top:var(--journey-sticky-top, -100vh); padding-bottom:clamp(60px,7vw,120px)!important; }
+}
+
+/* Align the journey introduction with the video and page gutter. */
+body.rayadh-redesign #journey .journey-orbit-heading { max-width:none; margin-inline:0; text-align:left; }
+body.rayadh-redesign #journey .journey-orbit-heading p { margin-left:0; margin-right:0; }
+
+@media(min-width:851px) {
+  body.rayadh-redesign #journey .journey-orbit-heading { display:grid; grid-template-columns:minmax(0,1fr) minmax(260px,.52fr); column-gap:clamp(40px,6vw,110px); align-items:end; }
+  body.rayadh-redesign #journey .journey-orbit-heading .pill { grid-column:1; justify-self:start; }
+  body.rayadh-redesign #journey .journey-orbit-heading h2 { grid-column:1; }
+  body.rayadh-redesign #journey .journey-orbit-heading p { grid-column:2; grid-row:1 / span 2; margin:0; max-width:480px; }
+}
+
+/* Layered journey cards inspired by the reference feedback stack. */
+body.rayadh-redesign #journey .journey-video-steps { display:flex; flex-direction:column; align-items:center; gap:0; padding:clamp(60px,8vw,120px) 0; }
+body.rayadh-redesign #journey .journey-video-steps li { position:sticky; top:clamp(90px,16vh,150px); width:min(100%,430px); min-height:480px; padding:12px 12px 40px; margin-bottom:clamp(60px,14vh,140px); border:1px solid rgba(178,224,244,.32); border-radius:14px; background:#dbe9ef; color:#102335; box-shadow:0 14px 45px rgba(0,0,0,.25); text-align:center; }
+body.rayadh-redesign #journey .journey-video-steps li:nth-child(1) { transform:rotate(-3deg); }
+body.rayadh-redesign #journey .journey-video-steps li:nth-child(2) { transform:rotate(2deg); }
+body.rayadh-redesign #journey .journey-video-steps li:nth-child(3) { transform:rotate(-2deg); }
+body.rayadh-redesign #journey .journey-video-steps li:nth-child(4) { transform:rotate(1deg); margin-bottom:0; }
+body.rayadh-redesign #journey .journey-video-steps img { display:block; width:100%; height:280px; object-fit:cover; border-radius:7px; filter:none; }
+body.rayadh-redesign #journey .journey-video-steps h3 { margin:28px 16px 10px; font-size:26px; color:#102335; }
+body.rayadh-redesign #journey .journey-video-steps p { margin:0 auto; max-width:290px; color:#40576a; font-size:15px; }
+@media(min-width:851px) and (prefers-reduced-motion:no-preference) { body.rayadh-redesign #journey { position:relative; top:auto; } }
+@media(max-width:600px) { body.rayadh-redesign #journey .journey-video-steps li { width:min(92%,380px); min-height:410px; top:80px; } body.rayadh-redesign #journey .journey-video-steps img { height:220px; } }
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign #journey .journey-video-steps li { position:relative; top:auto; transform:none!important; margin-bottom:18px; } }
+
+/* Keep the journey video behind the stacked step cards. */
+@media(min-width:701px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #journey .journey-video-panel { position:sticky; top:10vh; height:80vh; aspect-ratio:auto; }
+  body.rayadh-redesign #journey .journey-video-steps { position:relative; z-index:1; margin-top:-80vh; padding-top:clamp(60px,12vh,120px); }
+}
+
+@media(min-width:701px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #journey .journey-video-steps { padding-top:80vh; }
+}
+
+/* Icon-led journey cards over the video. */
+body.rayadh-redesign #journey .journey-video-steps li { min-height:300px; display:flex; flex-direction:column; justify-content:center; align-items:center; padding:36px; background:rgba(8,27,43,.92); border:1px solid rgba(85,211,255,.28); -webkit-backdrop-filter:blur(15px); backdrop-filter:blur(15px); }
+body.rayadh-redesign #journey .journey-video-steps img { width:120px; height:120px; object-fit:contain; border-radius:0; }
+body.rayadh-redesign #journey .journey-video-steps h3 { color:#f4f8fa; margin:18px 0 10px; }
+body.rayadh-redesign #journey .journey-video-steps p { color:#b5cbd8; }
+@media(max-width:600px) { body.rayadh-redesign #journey .journey-video-steps li { min-height:270px; padding:28px; } body.rayadh-redesign #journey .journey-video-steps img { width:100px; height:100px; } }
+
+body.rayadh-redesign #journey .journey-video-steps li { width:min(100%,340px); }
+@media(max-width:600px) { body.rayadh-redesign #journey .journey-video-steps li { width:min(92%,320px); } }
+
+body.rayadh-redesign #journey .journey-video-steps li { background:rgba(3,11,22,.96); }
+
+/* Cloud landscape behind the journey cards. */
+body.rayadh-redesign #journey .journey-video-panel { background:#06172a url('assets/rayadhcloud-services-landscape.png') center / cover no-repeat; }
+
+/* Restore the simple journey steps below the video. */
+body.rayadh-redesign #journey .journey-video-panel { position:relative; top:auto; height:auto; aspect-ratio:16 / 8; }
+body.rayadh-redesign #journey .journey-video-steps { position:relative; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:start; gap:clamp(24px,3vw,56px); margin:0; padding:clamp(34px,4vw,64px) 0 0; }
+body.rayadh-redesign #journey .journey-video-steps li:nth-child(n) { position:static; top:auto; width:auto; min-height:0; margin:0; padding:0; display:block; text-align:left; transform:none; border:0; border-radius:0; background:transparent; box-shadow:none; -webkit-backdrop-filter:none; backdrop-filter:none; }
+body.rayadh-redesign #journey .journey-video-steps img { width:34px; height:34px; object-fit:contain; filter:brightness(0) saturate(100%) invert(75%) sepia(54%) saturate(1111%) hue-rotate(158deg) brightness(103%); }
+body.rayadh-redesign #journey .journey-video-steps h3 { margin:22px 0 10px; color:#f3f6fa; font-size:clamp(20px,1.5vw,25px); }
+body.rayadh-redesign #journey .journey-video-steps p { margin:0; max-width:none; color:#abb9c8; }
+@media(max-width:850px) { body.rayadh-redesign #journey .journey-video-steps { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:32px; } }
+@media(max-width:700px) { body.rayadh-redesign #journey .journey-video-panel { aspect-ratio:4 / 3; } }
+@media(max-width:480px) { body.rayadh-redesign #journey .journey-video-steps { grid-template-columns:1fr; } }
+
+/* Place the journey details over the video, with a dark readability layer. */
+body.rayadh-redesign #journey .journey-video-panel video { position:absolute; inset:0; }
+body.rayadh-redesign #journey .journey-video-panel::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(2,12,24,.88),rgba(2,12,24,.5) 43%,rgba(2,12,24,.08) 75%); pointer-events:none; }
+body.rayadh-redesign #journey .journey-video-steps { position:relative; z-index:1; padding:clamp(30px,4vw,64px); }
+@media(max-width:700px) { body.rayadh-redesign #journey .journey-video-panel { min-height:480px; } }
+@media(max-width:480px) { body.rayadh-redesign #journey .journey-video-panel { min-height:700px; } }
+
+/* Anchor the journey details near the bottom of the video. */
+body.rayadh-redesign #journey .journey-video-panel { display:flex; align-items:flex-end; }
+body.rayadh-redesign #journey .journey-video-panel::after { background:linear-gradient(0deg,rgba(2,12,24,.92),rgba(2,12,24,.56) 38%,rgba(2,12,24,.08) 78%); }
+body.rayadh-redesign #journey .journey-video-steps { width:100%; }
+
+/* Reveal each journey step in sequence when the video enters view. */
+@media(prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #journey .journey-video-steps.is-ready li:nth-child(n) { opacity:0; transform:translateY(22px); transition:opacity .8s ease,transform .8s ease; transition-delay:calc(var(--journey-step-index) * .28s); }
+  body.rayadh-redesign #journey .journey-video-steps.is-visible li:nth-child(n) { opacity:1; transform:translateY(0); }
+}
+
+/* Individual rectangular panels for the four journey steps. */
+body.rayadh-redesign #journey .journey-video-steps li:nth-child(n) {
+  min-height:190px;
+  padding:26px;
+  border:1px solid rgba(112,205,240,.22);
+  border-radius:12px;
+  background:rgba(5,23,39,.88);
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+}
+@media(max-width:700px) { body.rayadh-redesign #journey .journey-video-steps li:nth-child(n) { min-height:160px; padding:20px; } }
+
+body.rayadh-redesign #journey .journey-video-steps li:nth-child(n) {
+  border:0;
+  background:rgba(20,53,72,.38);
+  -webkit-backdrop-filter:blur(18px) saturate(125%);
+  backdrop-filter:blur(18px) saturate(125%);
+}
+
+/* Scroll-driven blue light sweep across each journey divider. */
+@media (min-width:851px) {
+  body.rayadh-redesign #journey.journey-orbit-section {
+    position:relative!important;
+    top:auto!important;
+    z-index:2!important;
+    min-height:220vh!important;
+  }
+  body.rayadh-redesign #journey .journey-video-panel {
+    position:sticky!important;
+    top:0!important;
+    height:100vh!important;
+    min-height:680px!important;
+    aspect-ratio:auto!important;
+  }
+}
+@media (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #journey .journey-video-steps li {
+    position:relative;
+    overflow:hidden;
+  }
+  body.rayadh-redesign #journey .journey-video-steps li::after {
+    content:"";
+    position:absolute;
+    right:0;
+    bottom:0;
+    left:0;
+    height:1px;
+    background:linear-gradient(90deg,rgba(132,222,255,.18),#55d3ff 48%,rgba(132,222,255,.18));
+    transform:scaleX(var(--journey-line-progress,0));
+    transform-origin:left center;
+    box-shadow:0 0 12px rgba(85,211,255,.85);
+  }
+  body.rayadh-redesign #journey .journey-video-steps.is-visible li::after {
+    animation:none;
+  }
+}
+@keyframes journeyDividerSweep { to { transform:scaleX(1); } }
+@media (prefers-reduced-motion:reduce) {
+  body.rayadh-redesign #journey .journey-video-steps li::after {
+    content:"";
+    position:absolute;
+    right:0;
+    bottom:0;
+    left:0;
+    height:1px;
+    background:rgba(132,222,255,.5);
+  }
+}
+
+/* Blue-lit data centre photograph for the contact banner. */
+body.rayadh-redesign .rayadah-contact .contact-wrap {
+  background-image:linear-gradient(90deg,rgba(3,17,30,.82),rgba(3,20,35,.62)),url('https://images.pexels.com/photos/17323801/pexels-photo-17323801.jpeg?auto=compress&cs=tinysrgb&w=1920')!important;
+}
+
+/* Continue the FAQ's dark lower edge through the space above the CTA. */
+body.rayadh-redesign section.rayadah-contact.contact.section-shell { background:#111828!important; }
+
+/* Operating model: horizontal rows and a shared visual. */
+body.rayadh-redesign #story .model-rows { position:relative; isolation:isolate; margin-top:clamp(56px,6vw,96px); }
+body.rayadh-redesign #story .model-row { position:relative; width:100%; min-height:145px; display:grid; grid-template-columns:48px minmax(180px,1fr) minmax(220px,32%); gap:clamp(14px,2vw,32px); align-items:center; padding:24px clamp(20px,2vw,32px); text-align:left; background:transparent; color:#c2cbd5; border:0; border-bottom:1px solid rgba(191,215,227,.18); cursor:pointer; transition:background .3s ease,color .3s ease; }
+body.rayadh-redesign #story .model-row.is-active { color:#fff; background:linear-gradient(105deg,#176c91 0%,#0d3f62 42%,#0a1b2d 100%); }
+body.rayadh-redesign #story .model-row-number { color:#58d3ff; font-size:19px; }
+body.rayadh-redesign #story .model-row-title { font-size:clamp(22px,2vw,30px); line-height:1.15; font-weight:500; max-width:300px; }
+body.rayadh-redesign #story .model-row-description { grid-column:3; font-size:15px; line-height:1.55; }
+body.rayadh-redesign #story .model-rows-image { position:absolute; z-index:2; left:48%; top:50%; transform:translate(-50%,-50%); width:clamp(200px,23vw,340px); aspect-ratio:1; overflow:hidden; border-radius:8px; pointer-events:none; background:#020b14; box-shadow:0 16px 45px rgba(0,0,0,.24); }
+body.rayadh-redesign #story .model-rows-image img { display:block; width:100%; height:100%; object-fit:cover; }
+body.rayadh-redesign #story .model-row:focus-visible { outline:2px solid #55d3ff; outline-offset:3px; z-index:3; }
+@media(max-width:850px) { body.rayadh-redesign #story .model-rows-image { position:relative; left:auto; top:auto; transform:none; width:min(100%,320px); margin:0 auto 28px; } body.rayadh-redesign #story .model-row { grid-template-columns:36px minmax(0,1fr); min-height:0; } body.rayadh-redesign #story .model-row-description { grid-column:2; } }
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign #story .model-row { transition:none; } }
+
+/* Keep rows neutral until interaction, then reveal their image. */
+body.rayadh-redesign #story .model-rows-image { opacity:0; visibility:hidden; transition:opacity .3s ease,visibility .3s ease; }
+body.rayadh-redesign #story .model-rows.has-active .model-rows-image { opacity:1; visibility:visible; }
+body.rayadh-redesign #story .model-rows.has-active .model-row:not(.is-active) { color:rgba(194,203,213,.48); }
+@media(max-width:850px) { body.rayadh-redesign #story .model-rows-image { position:absolute; width:min(36vw,220px); left:50%; top:50%; transform:translate(-50%,-50%); } body.rayadh-redesign #story .model-rows.has-active .model-rows-image { opacity:.3; } }
+@media(prefers-reduced-motion:reduce) { body.rayadh-redesign #story .model-rows-image { transition:none; } }
+
+body.rayadh-redesign #story .model-row.is-active { background:linear-gradient(105deg,#39c3ef 0%,#118dbb 38%,#0b4262 70%,#0a1b2d 100%); }
+
+body.rayadh-redesign #story .model-row.is-active { background:linear-gradient(105deg,#55d3ff 0%,#25b8e7 35%,#0874a1 65%,#0a2438 100%); }
+
+/* The operating-model image follows the pointer inside the rows. */
+@media(min-width:851px) and (hover:hover) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #story .model-rows-image { left:var(--model-image-x,48%); top:var(--model-image-y,50%); transition:opacity .3s ease,visibility .3s ease; }
+}
+
+/* No glow on operating-model rows or their floating image. */
+body.rayadh-redesign #story .model-row,
+body.rayadh-redesign #story .model-row:is(:hover,:focus-visible,.is-active),
+body.rayadh-redesign #story .model-rows-image { box-shadow:none!important; filter:none; }
+
+body.rayadh-redesign #story .model-row.is-active {
+  background:linear-gradient(110deg,#44c9f0 0%,#139dce 28%,#0d628a 60%,#10283e 100%);
+}
+
+body.rayadh-redesign #story .model-row.is-active { background:linear-gradient(180deg,#55d3ff 0%,#2b90b8 42%,#111a2b 100%); border-radius:6px; }
+
+body.rayadh-redesign #story .model-row.is-active { background:linear-gradient(180deg,#73e2ff 0%,#55d3ff 24%,#258db7 65%,#15243a 100%); }
+
+/* Open journey steps with individual dividers. */
+body.rayadh-redesign #journey .journey-video-steps li:nth-child(n) {
+  min-height:0;
+  padding:0 0 24px;
+  border:0;
+  border-bottom:1px solid rgba(212,238,249,.72);
+  border-radius:0;
+  background:transparent;
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+}
+
+/* Image-led operating model with three editorial cards. */
+body.rayadh-redesign #story.rayadah-model { position:relative; isolation:isolate; overflow:hidden; display:block; width:calc(100% - 2 * var(--page-gutter)); max-width:none; margin-inline:auto; padding:clamp(50px,6vw,100px)!important; min-height:760px; border-radius:24px; background:linear-gradient(90deg,rgba(2,13,27,.94),rgba(3,19,35,.78) 55%,rgba(3,15,29,.68)),url('https://images.pexels.com/photos/37605911/pexels-photo-37605911.jpeg?auto=compress&cs=tinysrgb&w=1920') center / cover no-repeat!important; }
+body.rayadh-redesign #story .rayadah-section-intro { position:relative; top:auto; padding:0; max-width:1050px; }
+body.rayadh-redesign #story .rayadah-section-intro h2 { max-width:900px; }
+body.rayadh-redesign #story .rayadah-section-intro p { max-width:640px; color:#e0e8ee; }
+body.rayadh-redesign #story .rayadah-section-intro .mini-cta { position:static; transform:none; margin-top:24px; }
+body.rayadh-redesign #story .model-feature-cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; max-width:1080px; margin-top:clamp(65px,9vw,150px); }
+body.rayadh-redesign #story .model-feature-card { min-height:320px; display:flex; flex-direction:column; align-items:flex-start; padding:28px; border:1px solid rgba(210,237,247,.35); border-radius:22px; background:rgba(4,20,36,.48); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); color:#fff; }
+body.rayadh-redesign #story .model-feature-card:first-child { background:#edf6f8; border-color:#edf6f8; color:#102335; }
+body.rayadh-redesign #story .model-feature-card h3 { margin:0; color:inherit; font-size:clamp(26px,2vw,36px); font-weight:400; line-height:1.08; letter-spacing:-.035em; }
+body.rayadh-redesign #story .model-feature-card p { margin:auto 0 28px; padding-top:42px; color:inherit; font-size:15px; line-height:1.5; }
+body.rayadh-redesign #story .model-feature-card a { display:inline-flex; align-items:center; gap:12px; padding:11px 17px; border-radius:999px; background:#55d3ff; color:#061c2d; font-size:14px; font-weight:600; text-decoration:none; }
+body.rayadh-redesign #story .model-feature-card a:is(:hover,:focus-visible) { background:#9be8ff; }
+@media(max-width:850px) { body.rayadh-redesign #story.rayadah-model { width:calc(100% - 32px); padding:40px 24px!important; min-height:0; } body.rayadh-redesign #story .model-feature-cards { grid-template-columns:1fr; margin-top:50px; } body.rayadh-redesign #story .model-feature-card { min-height:230px; } }
+
+/* Space between the hero strip and operating-model panel. */
+body.rayadh-redesign #story.rayadah-model { margin-top:clamp(80px,8vw,150px); }
+@media(max-width:850px) { body.rayadh-redesign #story.rayadah-model { margin-top:70px; } }
+
+body.rayadh-redesign #story .model-feature-card:first-child { background:#55d3ff; border-color:#55d3ff; color:#082236; }
+body.rayadh-redesign #story .model-feature-card:first-child a { background:#082236; color:#fff; }
+body.rayadh-redesign #story .model-feature-card:first-child a:is(:hover,:focus-visible) { background:#16445c; }
+
+/* Compact static-image journey panel: keep all four steps inside the panel. */
+body.rayadh-redesign #journey .journey-video-panel {
+  aspect-ratio:16 / 5.1 !important;
+  height:auto !important;
+  min-height:0 !important;
+  display:flex;
+  align-items:flex-end;
+  overflow:hidden;
+}
+body.rayadh-redesign #journey .journey-video-panel > img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:0;
+}
+body.rayadh-redesign #journey .journey-video-steps {
+  position:relative;
+  z-index:2;
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  align-items:stretch;
+  gap:clamp(18px,3vw,52px);
+  padding:clamp(24px,3vw,46px) clamp(24px,3vw,46px) clamp(34px,5vw,68px);
+  align-self:flex-end;
+}
+body.rayadh-redesign #journey .journey-video-steps li:nth-child(n) {
+  min-width:0;
+  min-height:0;
+  padding:0 0 20px;
+  overflow:hidden;
+}
+body.rayadh-redesign #journey .journey-video-steps h3 { margin-top:14px; margin-bottom:6px; }
+body.rayadh-redesign #journey .journey-video-steps img { width:30px; height:30px; }
+body.rayadh-redesign #journey .journey-video-steps h3,
+body.rayadh-redesign #journey .journey-video-steps p { overflow-wrap:anywhere; }
+@media(max-width:850px) {
+  body.rayadh-redesign #journey .journey-video-steps { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:480px) {
+  body.rayadh-redesign #journey .journey-video-panel { aspect-ratio:4 / 2.4 !important; }
+  body.rayadh-redesign #journey .journey-video-steps { grid-template-columns:1fr; padding:24px; }
+}
+
+/* FAQ refresh: compact centered accordion inspired by the supplied reference. */
+body.rayadh-redesign #journey.journey-orbit-section {
+  position:relative!important;
+  top:auto!important;
+  z-index:auto!important;
+  margin-bottom:0!important;
+  background:#062a3a!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+body.rayadh-redesign #faqs.rayadah-faqs {
+  margin-top:0!important;
+  border-top:0!important;
+  border:0!important;
+  box-shadow:none!important;
+  padding:clamp(70px,8vw,120px) clamp(24px,6vw,96px) clamp(80px,9vw,135px)!important;
+  background:radial-gradient(ellipse 78% 58% at 50% 46%,rgba(83,181,207,.62) 0%,rgba(42,126,153,.48) 38%,rgba(8,48,65,.18) 72%,transparent 100%),linear-gradient(180deg,#062a3a 0%,#092b3b 12%,#12263a 30%,#0b3448 49%,#062a3a 100%)!important;
+  position:relative;
+  isolation:isolate;
+}
+
+/* Give the sticky card enough scroll distance without changing its proportions. */
+@media (min-width:851px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign .rayadah-page { overflow:visible!important; }
+  body.rayadh-redesign #journey.journey-orbit-section { min-height:0!important; padding-bottom:0!important; overflow:visible!important; }
+  body.rayadh-redesign #journey.journey-orbit-section::after { display:none!important; }
+  body.rayadh-redesign #journey .journey-scroll-track { position:relative; height:calc(100vh + 100vh); }
+  body.rayadh-redesign #journey .journey-scroll-scene { position:sticky; top:20px; }
+  body.rayadh-redesign #journey .journey-video-panel { position:relative!important; top:auto!important; height:min(31.875vw, max(220px, calc(100vh - 340px)))!important; min-height:0!important; aspect-ratio:auto!important; }
+  body.rayadh-redesign #journey .journey-video-steps li:nth-child(n) { position:relative!important; }
+  body.rayadh-redesign #journey .journey-video-steps li::after { height:1px; bottom:-1px; z-index:3; background:#55d3ff; box-shadow:none; }
+  body.rayadh-redesign #journey .journey-video-steps li:nth-child(n) { overflow:visible; }
+}
+@media (max-width:850px), (prefers-reduced-motion:reduce) {
+  body.rayadh-redesign #journey.journey-orbit-section { min-height:0!important; }
+  body.rayadh-redesign #journey .journey-video-panel { position:relative!important; top:auto!important; }
+  body.rayadh-redesign #journey .journey-video-steps li::after { transform:scaleX(1)!important; }
+}
+body.rayadh-redesign #faqs.rayadah-faqs::before {
+  display:none!important;
+}
+body.rayadh-redesign #faqs.rayadah-faqs::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  background:linear-gradient(180deg,rgba(4,18,32,.04),rgba(4,18,32,.18));
+  pointer-events:none;
+}
+body.rayadh-redesign #faqs.rayadah-faqs > * { position:relative; z-index:1; }
+body.rayadh-redesign #faqs .rayadah-section-intro {
+  max-width:760px;
+  margin:0 auto;
+  text-align:center;
+}
+body.rayadh-redesign #faqs .rayadah-section-intro .pill { margin-inline:auto; }
+body.rayadh-redesign #faqs .rayadah-section-intro h2 {
+  margin:27px auto 0;
+  max-width:700px;
+  font-size:clamp(45px,5vw,78px);
+  line-height:.98;
+  letter-spacing:-3.5px;
+  font-weight:300;
+}
+body.rayadh-redesign #faqs .rayadah-section-intro p {
+  max-width:650px;
+  margin:28px auto 0;
+  color:#b7c5d1;
+}
+body.rayadh-redesign #faqs .rayadah-faq-list {
+  width:min(860px,100%)!important;
+  max-width:860px!important;
+  margin:clamp(54px,6vw,82px) auto 0!important;
+}
+body.rayadh-redesign #faqs .rayadah-faq {
+  margin:0 0 10px;
+  border:1px solid rgba(129,202,230,.18);
+  border-radius:10px;
+  background:rgba(74,139,166,.16);
+  overflow:hidden;
+}
+body.rayadh-redesign #faqs .rayadah-faq:first-child { border-top-color:transparent; }
+body.rayadh-redesign #faqs .rayadah-faq-question {
+  width:100%;
+  min-height:58px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  padding:16px 18px 16px 20px;
+  color:#f2f7fa;
+  text-align:left;
+  font-size:16px;
+  font-weight:600;
+}
+body.rayadh-redesign #faqs .rayadah-faq-question > span {
+  flex:0 0 28px;
+  width:28px;
+  height:28px;
+  display:grid;
+  place-items:center;
+  border-radius:5px;
+  background:#0b3d53;
+  color:#72ddff;
+  font-size:20px;
+  line-height:1;
+}
+body.rayadh-redesign #faqs .rayadah-faq-answer {
+  padding:0 20px 18px;
+  color:#c4d2dc;
+}
+body.rayadh-redesign #faqs .rayadah-faq-answer p { max-width:680px; margin:0; font-size:14px; line-height:1.55; }
+@media(max-width:600px) {
+  body.rayadh-redesign #faqs.rayadah-faqs { margin-top:0!important; padding:64px 18px 78px!important; }
+  body.rayadh-redesign #faqs .rayadah-section-intro h2 { font-size:clamp(38px,11vw,54px); }
+  body.rayadh-redesign #faqs .rayadah-faq-question { padding-left:16px; font-size:15px; }
+}
+
+/* Blend the conversation section directly out of the FAQ surface. */
+body.rayadh-redesign section.rayadah-contact.contact.section-shell {
+  margin-top:0!important;
+  padding-top:0!important;
+  padding-bottom:0!important;
+  background:#062a3a!important;
+}
+body.rayadh-redesign section#contact.rayadah-contact.contact.section-shell {
+  padding-block:0!important;
+}
+body.rayadh-redesign .rayadah-contact .contact-wrap {
+  margin-top:0!important;
+  padding-top:clamp(70px,8vw,120px)!important;
+  background-image:linear-gradient(180deg,#062a3a 0%,rgba(6,42,58,.92) 16%,rgba(5,24,38,.82) 42%,rgba(5,18,31,.86)),url('assets/rayadah-cta-banner-v2.png')!important;
+  background-position:center top!important;
+  background-size:cover!important;
+  background-color:#062a3a!important;
+}
+body.rayadh-redesign .rayadah-contact .contact-wrap::before {
+  display:none!important;
+}
+body.rayadh-redesign .rayadah-contact .contact-wrap > * { position:relative; z-index:1; }
+
+/* Open line-form treatment for the conversation section. */
+body.rayadh-redesign .rayadah-contact .contact-form {
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  backdrop-filter:none;
+  -webkit-backdrop-filter:none;
+  border-radius:0!important;
+  padding:0!important;
+}
+body.rayadh-redesign .rayadah-contact .contact-form > label {
+  display:block;
+  padding:0 0 14px;
+  margin:0 0 22px;
+  border-bottom:1px solid rgba(189,228,244,.5);
+  color:#edf7fb;
+}
+body.rayadh-redesign .rayadah-contact .contact-form input,
+body.rayadh-redesign .rayadah-contact .contact-form textarea,
+body.rayadh-redesign .rayadah-contact .contact-select-trigger {
+  width:100%;
+  margin-top:10px;
+  padding:0;
+  border:0!important;
+  outline:0;
+  background:transparent!important;
+  color:#f5fbff;
+  box-shadow:none!important;
+}
+body.rayadh-redesign .rayadah-contact .contact-form input::placeholder,
+body.rayadh-redesign .rayadah-contact .contact-form textarea::placeholder { color:#a9bbc7; }
+body.rayadh-redesign .rayadah-contact .contact-form textarea { min-height:62px; resize:vertical; }
+body.rayadh-redesign .rayadah-contact .contact-select-trigger { display:flex; justify-content:space-between; text-align:left; }
+body.rayadh-redesign .rayadah-contact .contact-form > .button-primary {
+  margin-top:4px;
+  display:inline-flex;
+  align-items:center;
+  gap:16px;
+  height:48px;
+  min-width:0;
+  justify-content:flex-end;
+  padding:6px 7px 6px 22px;
+  border:1px solid rgba(85,211,255,.62);
+  border-radius:999px;
+  background:rgba(8,35,56,.4);
+  color:#f5fbff;
+  font-size:15px;
+  font-weight:700;
+}
+body.rayadh-redesign .rayadah-contact .contact-form > .button-primary .arrow {
+  width:34px;
+  height:34px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:#55d3ff;
+  color:#062236;
+  background-image:url('assets/frame-arrow.png')!important;
+  background-position:center;
+  background-size:16px 16px;
+  background-repeat:no-repeat;
+}
+body.rayadh-redesign .rayadah-contact .contact-form > .button-primary .arrow::before {
+  content:none!important;
+}
+@media(min-width:1001px) {
+  body.rayadh-redesign .rayadah-contact .contact-form { width:100%; max-width:620px; justify-self:end; }
+}
+
+/* Give the operating-model title enough room for its intended two lines. */
+@media(min-width:851px) {
+  body.rayadh-redesign #story .rayadah-section-intro { max-width:1300px; }
+  body.rayadh-redesign #story .rayadah-section-intro h2 { max-width:1250px; }
+}
+
+/* Compact operating-model section with copy and action on the right. */
+body.rayadh-redesign #story.rayadah-model { min-height:0; padding-top:clamp(45px,4vw,70px)!important; padding-bottom:clamp(45px,4vw,70px)!important; }
+body.rayadh-redesign #story .model-feature-cards { margin-top:clamp(45px,5vw,80px); }
+@media(min-width:1001px) {
+  body.rayadh-redesign #story .rayadah-section-intro { max-width:none; display:grid; grid-template-columns:minmax(0,1fr) minmax(260px,.42fr); column-gap:clamp(36px,5vw,90px); align-items:start; }
+  body.rayadh-redesign #story .rayadah-section-intro .pill { grid-column:1; grid-row:1; justify-self:start; }
+  body.rayadh-redesign #story .rayadah-section-intro h2 { grid-column:1; grid-row:2 / span 2; }
+  body.rayadh-redesign #story .rayadah-section-intro p { grid-column:2; grid-row:2; margin:0; }
+  body.rayadh-redesign #story .rayadah-section-intro .mini-cta { grid-column:2; grid-row:3; justify-self:start; margin-top:20px; }
+}
+
+/* Keep a 30px outer gutter around the operating-model background. */
+@media(min-width:851px) {
+  body.rayadh-redesign #story.rayadah-model { width:calc(100% - 60px); margin-left:30px; margin-right:30px; }
+}
+
+/* Pin the operating model while the active card advances with scroll. */
+@media(min-width:1001px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign .model-scroll-stage { position:relative; height:340vh; padding-top:clamp(80px,8vw,150px); }
+  body.rayadh-redesign #story.rayadah-model { position:sticky; top:5vh; margin-top:0; min-height:90vh; display:flex; flex-direction:column; justify-content:center; }
+  body.rayadh-redesign #story .model-feature-cards { margin-top:clamp(38px,4vw,70px); }
+  body.rayadh-redesign #story .model-feature-card:first-child:not(.is-current) { background:rgba(4,20,36,.48); border-color:rgba(210,237,247,.35); color:#fff; }
+  body.rayadh-redesign #story .model-feature-card:first-child:not(.is-current) a { background:#55d3ff; color:#061c2d; }
+  body.rayadh-redesign #story .model-feature-card.is-current { background:#55d3ff; border-color:#55d3ff; color:#082236; }
+  body.rayadh-redesign #story .model-feature-card.is-current a { background:#082236; color:#fff; }
+  body.rayadh-redesign #story .model-feature-card { transition:background .45s ease,color .45s ease,border-color .45s ease; }
+}
+
+/* Change the background along with the active operating-model card. */
+body.rayadh-redesign #story .model-feature-card p { margin-bottom:0; }
+@media (min-width:851px) {
+  body.rayadh-redesign #story .model-feature-card p { min-height:calc(4.5em + 42px); }
+}
+@media(min-width:1001px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign .model-scroll-stage[data-active-card="0"] #story.rayadah-model { background-image:linear-gradient(90deg,rgba(2,13,27,.94),rgba(3,19,35,.78) 55%,rgba(3,15,29,.68)),url('https://images.pexels.com/photos/6466141/pexels-photo-6466141.jpeg?auto=compress&cs=tinysrgb&w=1920')!important; }
+  body.rayadh-redesign .model-scroll-stage[data-active-card="1"] #story.rayadah-model { background-image:linear-gradient(90deg,rgba(2,13,27,.94),rgba(3,19,35,.78) 55%,rgba(3,15,29,.68)),url('https://images.pexels.com/photos/37605911/pexels-photo-37605911.jpeg?auto=compress&cs=tinysrgb&w=1920')!important; }
+  body.rayadh-redesign .model-scroll-stage[data-active-card="2"] #story.rayadah-model { background-image:linear-gradient(90deg,rgba(2,13,27,.94),rgba(3,19,35,.78) 55%,rgba(3,15,29,.68)),url('https://images.pexels.com/photos/6424590/pexels-photo-6424590.jpeg?auto=compress&cs=tinysrgb&w=1920')!important; }
+}
+
+/* Crossfade the operating-model backgrounds. */
+@media(min-width:1001px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #story.rayadah-model { background-image:none!important; background-color:#071725!important; }
+  body.rayadh-redesign #story .model-background-layer { position:absolute; inset:0; z-index:-1; opacity:0; pointer-events:none; transition:opacity .8s ease; background-position:center; background-size:cover; }
+  body.rayadh-redesign #story .model-background-layer.is-visible { opacity:1; }
+}
+@media(min-width:1001px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign .model-scroll-stage[data-active-card] #story.rayadah-model { background-image:none!important; }
+}
+
+@media(min-width:1001px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #story.rayadah-model { top:30px; min-height:calc(100vh - 60px); }
+}
+
+@media(min-width:1001px) and (prefers-reduced-motion:no-preference) {
+  body.rayadh-redesign #story.rayadah-model { justify-content:flex-start; }
+  body.rayadh-redesign #story .model-feature-cards { margin-top:clamp(56px,5vw,80px); }
+}
+.rayadh-redesign .services-menu {
+  background:linear-gradient(110deg,#101c2e 0%,#11283c 52%,#103c53 100%);
+  border-color:rgba(105,203,235,.3);
+}
+.rayadh-redesign .services-menu .services-intro > span { color:#86d9f4; }
+.rayadh-redesign .services-menu .service-category:is(.active,:hover,:focus-visible) {
+  background:rgba(85,211,255,.12);
+  color:#f2fbff;
+}
+.rayadh-redesign .services-menu .service-capabilities a:is(:hover,:focus-visible),
+.rayadh-redesign .services-menu .category-overview:is(:hover,:focus-visible) { color:#75ddff; }
+.rayadh-redesign #capabilities .storage-capability-link { position:absolute; z-index:5; right:24px; bottom:24px; display:grid; place-items:center; width:44px; height:44px; border:1px solid rgba(85,211,255,.55); border-radius:50%; color:#75ddff; font-size:22px; line-height:1; text-decoration:none; opacity:0; transition:opacity .2s ease; }
+.rayadh-redesign #capabilities .storage-capability-link span { display:block; width:16px; height:16px; font-size:0; background:url('assets/frame-arrow.png') center / contain no-repeat; filter:invert(1); }
+.rayadh-redesign #capabilities .cap-motion-card:is(:hover,:focus-within) .storage-capability-link { opacity:1; }
+@media(hover:none) { .rayadh-redesign #capabilities .storage-capability-link { opacity:1; } }
+.rayadh-redesign #capabilities .storage-capability-link:focus-visible { outline:2px solid #75ddff; outline-offset:4px; }
+body.rayadh-redesign #capabilities .cap-motion-card > span:nth-last-child(2) { padding:12px 0 0; }
+@media(max-width:600px) { .rayadh-redesign #capabilities .storage-capability-link { right:12px; bottom:0; font-size:12px; } }
+
+body.rayadh-redesign #calculator .calculator-select { display:block; position:relative; margin-top:12px; }
+body.rayadh-redesign #calculator .calculator-select > select { position:absolute; width:1px; height:1px; min-height:0; opacity:0; pointer-events:none; }
+body.rayadh-redesign #calculator .calculator-select-trigger { width:100%; min-height:58px; padding:14px 42px 14px 15px; border:1px solid rgba(111,198,230,.35); border-radius:8px; color:#f2fbff; background:#0a1b2b; text-align:left; font-size:14px; font-weight:700; cursor:pointer; }
+body.rayadh-redesign #calculator .calculator-select-trigger::after { content:""; position:absolute; right:17px; top:23px; width:8px; height:8px; border-right:1.5px solid #55d3ff; border-bottom:1.5px solid #55d3ff; transform:rotate(45deg); }
+body.rayadh-redesign #calculator .calculator-select-trigger:focus-visible { outline:2px solid #55d3ff; outline-offset:2px; }
+body.rayadh-redesign #calculator .calculator-select-list { position:absolute; z-index:20; top:calc(100% + 6px); left:0; right:0; padding:6px; border:1px solid rgba(111,198,230,.4); border-radius:10px; background:#10293a; box-shadow:0 14px 30px rgba(0,0,0,.35); }
+body.rayadh-redesign #calculator .calculator-select-list[hidden] { display:none; }
+body.rayadh-redesign #calculator .calculator-select-list button { display:block; width:100%; padding:11px 12px; border:0; border-radius:6px; background:transparent; color:#eaf7fc; text-align:left; cursor:pointer; }
+body.rayadh-redesign #calculator .calculator-select-list button:is(:hover,:focus-visible,[aria-selected="true"]) { background:rgba(85,211,255,.18); color:#fff; outline:none; }
+
+/* Calculator fields retain native select behaviour and use the cloud palette. */
+body.rayadh-redesign #calculator .rayadah-calculator-form select {
+  color-scheme:dark;
+  color:#f2fbff;
+  background-color:#0a1b2b;
+  border-color:rgba(111,198,230,.35);
+}
+body.rayadh-redesign #calculator .rayadah-calculator-form select:focus-visible {
+  outline:2px solid #55d3ff;
+  outline-offset:2px;
+}
+body.rayadh-redesign #calculator .rayadah-calculator-form select option {
+  color:#f2fbff;
+  background:#10293a;
+}
